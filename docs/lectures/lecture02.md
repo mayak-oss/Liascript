@@ -642,8 +642,7 @@ The picture below shows zinc oxide (ZnO) between a silver (Ag) and an ITO electr
 </div>
 
 
-![ZnO nanorod generator](Images/zno.gif "Applications, [pyroelectric effect](https://phys.org/news/2012-06-ancient-effect-harnessed-electricity.html)")
-
+![ZnO nanorod generator](../Images/zno.gif "Applications, [pyroelectric effect](https://phys.org/news/2012-06-ancient-effect-harnessed-electricity.html)")
 
 <div style="border-left:6px solid #ea580c; background:#ffedd5; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
 <div style="font-weight:bold; font-size:1.2em; color:#c2410c;">Infrared detector</div>
