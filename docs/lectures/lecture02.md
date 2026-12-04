@@ -551,3 +551,115 @@ It works like the piezoelectric effect, but the trigger is <b>temperature instea
 - [( )] Only at a constant temperature
 
 ---
+
+## <span style="color: blue">Primary and Secondary Effect</span>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+<div style="border-top:4px solid #ca8a04; margin-top:1.5em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#a16207;">Pyroelectric effect: primary vs. secondary</div>
+<div>A simple analogy:</div>
+</div>
+
+<div style="border:4px solid #055114; border-radius:20px; padding:10px 14px 16px 14px; margin:1.2em 0; text-align:center;">
+<div style="font-weight:bold; font-style:italic; color:#c2410c; margin-bottom:10px;">Primary = direct</div>
+<div style="width:100%; white-space:nowrap; font-size:0;">
+<div style="display:inline-block; vertical-align:middle; width:38%; box-sizing:border-box; white-space:normal; font-size:clamp(11px,2vw,16px); border:3px solid #07841e; color:#1f2937;font-weight:bold; padding:10px 4px;">Temperature</div>
+<div style="display:inline-block; vertical-align:middle; width:14%;"><div style="height:26px; width:70%; margin:0 auto; background:#f59e0b; clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div></div>
+<div style="display:inline-block; vertical-align:middle; width:38%; box-sizing:border-box; white-space:normal; font-size:clamp(11px,2vw,16px); border:3px solid #7c3aed; color:#6d28d9; font-weight:bold; padding:10px 4px;">Polarization change</div>
+</div>
+</div>
+
+<div style="border:4px solid #7c3aed; border-radius:20px; padding:10px 14px 16px 14px; margin:1.2em 0; text-align:center;">
+<div style="font-weight:bold; font-style:italic; color:#6d28d9; margin-bottom:10px;">Secondary = through strain</div>
+<div style="width:100%; white-space:nowrap; font-size:0;">
+<div style="display:inline-block; vertical-align:middle; width:26%; box-sizing:border-box; white-space:normal; font-size:clamp(11px,1.9vw,16px); border:3px solid #ea580c; color:#1f2937;font-weight:bold; padding:10px 4px;">Temperature</div>
+<div style="display:inline-block; vertical-align:middle; width:11%;"><div style="height:26px; width:70%; margin:0 auto; background:#f59e0b; clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div></div>
+<div style="display:inline-block; vertical-align:middle; width:26%; box-sizing:border-box; white-space:normal; font-size:clamp(11px,1.9vw,16px); border:3px solid #2563eb; color:#1d4ed8;font-weight:bold; padding:10px 4px;">Strain</div>
+<div style="display:inline-block; vertical-align:middle; width:11%;"><div style="height:26px; width:70%; margin:0 auto; background:#f59e0b; clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div></div>
+<div style="display:inline-block; vertical-align:middle; width:26%; box-sizing:border-box; white-space:normal; font-size:clamp(11px,1.9vw,16px); border:3px solid #7c3aed; color:#6d28d9; font-weight:bold; padding:10px 4px;">Polarization change</div>
+</div>
+</div>
+
+<div style="border-left:6px solid #ea580c; background:#ffedd5; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.5em 0 0.5em 0;">
+<div style="font-weight:bold; font-size:1.2em; color:#c2410c;">Primary pyroelectric effect</div>
+It is caused <b>directly by a temperature change</b> in the crystal structure. The material has a <b>built-in electric dipole</b> that changes with temperature, causing a voltage to appear. <b>No mechanical strain</b> is involved.<br>
+These materials generate a voltage directly due to temperature changes:
+</div>
+
+| Material | Notes |
+|---|---|
+| Triglycine sulfate (TGS) | A classic and widely studied pyroelectric material used in IR detectors |
+| Lithium tantalate (LiTaO<sub>3</sub>) | Used in sensors and non-contact thermometers |
+| Lithium niobate (LiNbO<sub>3</sub>) | Also common in sensors and laser systems |
+| Tourmaline | A naturally occurring mineral that exhibits a strong primary pyroelectric effect |
+
+<div style="border-left:6px solid #7c3aed; background:#ede9fe; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.5em 0 0.5em 0;">
+<div style="font-weight:bold; font-size:1.2em; color:#6d28d9;">Secondary pyroelectric effect</div>
+With increasing temperature, the <b>linear dimensions of the crystal change</b> (thermal expansion), which also leads to a change in spontaneous polarization. In these cases, the temperature change causes <b>mechanical strain</b>, which then induces polarization <b>via the piezoelectric effect</b>:
+</div>
+
+| Material | Notes |
+|---|---|
+| Quartz (SiO<sub>2</sub>) | Shows the secondary pyroelectric effect due to its piezoelectric properties, although it doesn't have a primary pyroelectric response |
+| Gallium orthophosphate (GaPO<sub>4</sub>) | Similar to quartz, exhibits secondary effects |
+| Barium titanate (BaTiO<sub>3</sub>) | In certain phases, it shows both piezoelectric and secondary pyroelectric behavior |
+
+<div style="border-left:6px solid #0284c7; background:#e0f2fe; color:#1f2937; border-radius:8px; padding:10px 16px; margin:1em 0;">
+<div style="font-weight:bold; color:#0369a1;">In simple words</div>
+<b>Primary:</b> the temperature acts directly on the crystal's own dipoles.<br>
+<b>Secondary:</b> the temperature makes the crystal expand or shrink, and because the crystal is also piezoelectric (see the earlier page), this deformation produces a charge.
+</div>
+
+<div style="border-top:4px solid #16a34a; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#15803d;">Where is the pyroelectric effect used?</div>
+</div>
+
+<div style="border-left:6px solid #16a34a; background:#dcfce7; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+Based on pyroelectrics are manufactured:
+<div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:8px;">
+<div style="background:#fff; color:#14532d; border:2px solid #16a34a; border-radius:20px; padding:4px 14px; font-weight:bold;">highly sensitive heat sensors</div>
+<div style="background:#fff; color:#14532d; border:2px solid #16a34a; border-radius:20px; padding:4px 14px; font-weight:bold;">thermoelectric converters</div>
+<div style="background:#fff; color:#14532d; border:2px solid #16a34a; border-radius:20px; padding:4px 14px; font-weight:bold;">low-power infrared radiation detectors</div>
+<div style="background:#fff; color:#14532d; border:2px solid #16a34a; border-radius:20px; padding:4px 14px; font-weight:bold;">etc.</div>
+</div>
+</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/ring.pyro.jpeg" alt="The overview of representative pyroelectric application" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://doi.org/10.1002/smll.202103960" target="_blank"><i>The overview of representative pyroelectric application</i></a></div></div>
+
+
+<div style="border-left:6px solid #0d9488; background:#ccfbf1; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+<div style="font-weight:bold; color:#0f766e;">In the picture above</div>
+Power generation · Hydrogen production · Pyroelectric imaging · Sensing · Sterilization / disinfection
+</div>
+
+<div style="border-left:6px solid #2563eb; background:#dbeafe; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+<div style="font-weight:bold; font-size:1.2em; color:#1d4ed8;">Power generation</div>
+The picture below shows zinc oxide (ZnO) between a silver (Ag) and an ITO electrode, with the temperature changing (dT/dt ≠ 0). ITO is transparent tin-doped indium oxide.
+</div>
+
+
+![ZnO nanorod generator](Images/zno.gif "Applications, [pyroelectric effect](https://phys.org/news/2012-06-ancient-effect-harnessed-electricity.html)")
+
+
+<div style="border-left:6px solid #ea580c; background:#ffedd5; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+<div style="font-weight:bold; font-size:1.2em; color:#c2410c;">Infrared detector</div>
+A pyroelectric detector contains a <b>cap with an infrared broadband filter</b>, the <b>pyroelectric element</b> and a <b>compensation element</b>. It is used as a <b>human (motion / presence) detector</b>.
+</div>
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/detect.pyro.png" alt="a Pyroelectric Detector" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="[https://YOUR-LINK-HERE](https://www.infratec.eu/sensor-division/service-support/glossary/pyroelectric-detector/)" target="_blank"><i>a Pyroelectric Detector</i></a></div></div>
+
+**Quick check 1:** Quartz generates a voltage when its temperature changes, although it has no primary pyroelectric response. Which effect is this?
+
+- [(X)] The secondary pyroelectric effect
+- [( )] The primary pyroelectric effect
+- [( )] The reverse piezoelectric effect
+
+**Quick check 2:** Which chain describes the secondary pyroelectric effect?
+
+- [( )] temperature → polarization change
+- [(X)] temperature → strain → polarization change
+- [( )] force → polarization change
