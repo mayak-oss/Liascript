@@ -447,3 +447,107 @@ Everything on the left side <b>measures</b> something: a force goes in, an elect
 - [( )] Microphone
 - [(X)] Sound emitter for ultrasonic waves
 - [( )] Strain sensor
+
+
+
+## <span style="color: blue">Pyroelectric Phenomenon</span>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+<div style="border-top:4px solid #ca8a04; margin-top:1.5em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#a16207;">Pyroelectrics</div>
+</div>
+
+
+<div style="text-align:center;">
+<video src="../Images/pyro.mov" autoplay muted loop playsinline style="width:400px; max-width:100%;"></video>
+</div>
+
+
+<div style="background:linear-gradient(135deg,#8bc34a,#689f38); color:#fff; border-radius:10px; padding:14px 18px; margin:1.2em 0; font-weight:bold; font-style:italic; font-size:1.1em;">
+Pyroelectrics are crystalline dielectrics that have spontaneous polarization in the absence of external influences.
+</div>
+
+<div style="max-width:460px; margin:1.2em auto; text-align:center; font-size:0.95em;">
+<div style="border-left:6px solid #ca8a04; background:#fef9c3; color:#1f2937; border-radius:8px; padding:10px 14px;">Pyroelectrics exhibit <b>spontaneous polarization along the polar axis</b>.</div>
+<div style="width:30px; height:34px; margin:6px auto; background:#ca8a04; clip-path:polygon(28% 0,72% 0,72% 55%,100% 55%,50% 100%,0 55%,28% 55%);"></div>
+<div style="border-left:6px solid #ca8a04; background:#fef9c3; color:#1f2937; border-radius:8px; padding:10px 14px;">In the presence of a polar axis, there is <b>no center of symmetry</b>.</div>
+<div style="width:30px; height:34px; margin:6px auto; background:#ca8a04; clip-path:polygon(28% 0,72% 0,72% 55%,100% 55%,50% 100%,0 55%,28% 55%);"></div>
+<div style="border-left:6px solid #16a34a; background:#dcfce7; color:#1f2937; border-radius:8px; padding:10px 14px;">Therefore, <b>any pyroelectric is a piezoelectric, but not vice versa</b>.</div>
+</div>
+
+<div style="max-width:620px; margin:1.5em auto;">
+<div style="display:flex; align-items:center; background:#2e7d32; border-radius:50%; padding:34px 6% 34px 11%; box-shadow:0 4px 12px rgba(0,0,0,0.25);">
+<div style="flex:0 0 26%; min-width:0; color:#fff; font-weight:bold; text-align:center; font-size:clamp(10px,2.1vw,15px);">Piezoelectrics</div>
+<div style="flex:1; min-width:0; display:flex; align-items:center; background:#fde047; border-radius:50%; padding:28px 6% 28px 14%;">
+<div style="flex:0 0 36%; min-width:0; color:#713f12; font-weight:bold; text-align:center; font-size:clamp(10px,2.1vw,15px);">Pyroelectrics</div>
+<div style="flex:1; min-width:0; background:#1d6fa5; color:#fff; font-weight:bold; text-align:center; border-radius:50%; padding:22px 4%; font-size:clamp(10px,2.1vw,15px);">Ferroelectrics</div>
+</div>
+</div>
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:1em 0; font-size:0.9em; color:#1f2937;">
+<div style="flex:1 1 200px; border-top:5px solid #2e7d32; background:#e8f5e9; border-radius:8px; padding:8px 12px;"><b>Piezoelectrics:</b> crystal structure without a center of symmetry</div>
+<div style="flex:1 1 200px; border-top:5px solid #ca8a04; background:#fef9c3; border-radius:8px; padding:8px 12px;"><b>Pyroelectrics:</b> spontaneous polarization along the polar axis</div>
+<div style="flex:1 1 200px; border-top:5px solid #1d6fa5; background:#e0f2fe; border-radius:8px; padding:8px 12px;"><b>Ferroelectrics:</b> spontaneous polarization that can be reoriented by an electric field</div>
+</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/Bati.png" alt="ABO3 crystal structure above and below Tc" style="max-width:520px; width:100%;"><div style="font-size:0.8em; color:#64748b;">Source:K. R., Rashmi & A., Jayarama & Bappalige, Navin & Pinto, Richard. (2017). A Review on Vibration Based Piezoelectric Energy Harvesters. </div></div>
+
+
+<div style="border-top:4px solid #ea580c; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#c2410c;">The pyroelectric effect</div>
+</div>
+
+<div style="border-left:6px solid #ea580c; background:#ffedd5; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+The <b>pyroelectric effect</b> is the ability of certain materials to <b>generate an electric charge in response to a change in temperature</b> (<b>both during heating and cooling</b>).
+</div>
+
+<div style="border-left:6px solid #2563eb; background:#dbeafe; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+<div style="font-weight:bold; color:#1d4ed8;">A long history</div>
+This effect has been known for a long time. In any case, the reaction of <b>tourmaline to heating by sunlight</b> was studied by <b>F. Aepinus (1762)</b>.
+</div>
+
+<div style="border-left:6px solid #dc2626; background:#fee2e2; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+A characteristic of pyroelectrics is the <b style="color:#dc2626;">pyroelectric coefficient <i>γ</i><sub><i>i</i></sub></b>, which determines the change in the potential on the faces of the crystal with a change in temperature by one degree.
+</div>
+
+
+
+<div style="border-left:6px solid #7c3aed; background:#f5f3ff; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+<div style="text-align:center; font-size:2em; font-weight:bold; margin:6px 0 10px 0;"><span style="color:#7c3aed;">Δ<i>P</i><sub><i>i</i></sub></span> = <span style="color:#dc2626;"><i>γ</i><sub><i>i</i></sub></span> · <span style="color:#2563eb;">Δ<i>T</i></span></div>
+<div style="display:flex; flex-wrap:wrap; justify-content:center; gap:16px; font-size:0.95em;">
+<div><b style="color:#7c3aed;">Δ<i>P</i><sub><i>i</i></sub></b> = dielectric polarisation change</div>
+<div><b style="color:#dc2626;"><i>γ</i><sub><i>i</i></sub></b> = pyroelectric coefficient</div>
+<div><b style="color:#2563eb;">Δ<i>T</i></b> = temperature change</div>
+</div>
+</div>
+
+<div style="border:3px solid #16a34a; background:#f0fdf4; color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; text-align:center;">
+<div style="font-weight:bold; color:#15803d;">For example</div>
+On a cube of zinc oxide measuring 1 × 1 × 1 cm, when the temperature changes by 1 degree, a potential of
+<div style="font-size:2em; font-weight:bold; color:#15803d;">750 V</div>
+appears.
+</div>
+
+<div style="border-left:6px solid #0284c7; background:#e0f2fe; color:#1f2937; border-radius:8px; padding:10px 16px; margin:1em 0;">
+<div style="font-weight:bold; color:#0369a1;">In simple words</div>
+It works like the piezoelectric effect, but the trigger is <b>temperature instead of force</b>: warm the crystal up or cool it down, and a charge appears on its faces. The three groups sit inside each other. Every ferroelectric is also a pyroelectric, and every pyroelectric is also a piezoelectric.
+</div>
+
+**Quick check 1:** Which statement is correct?
+
+- [(X)] Any pyroelectric is a piezoelectric, but not vice versa
+- [( )] Any piezoelectric is a pyroelectric
+- [( )] Pyroelectrics and piezoelectrics are exactly the same group
+
+**Quick check 2:** When does a pyroelectric crystal generate an electric charge?
+
+- [(X)] When its temperature changes, both during heating and cooling
+- [( )] Only while it is being heated
+- [( )] Only at a constant temperature
+
+---
