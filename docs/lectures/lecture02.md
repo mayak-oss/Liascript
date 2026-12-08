@@ -773,3 +773,174 @@ Stretching makes <i>L</i> larger and <i>A</i> smaller, so <i>R</i> goes up. Comp
 **Now you try:** Complete the rule for a metal strain gauge.
 
 When the conductive elements are stretched, their length [[ (increases) | decreases ]] and their cross section [[ increases | (decreases) ]]. As a result, the resistance [[ (increases) | decreases ]]. When the gauge is compressed, the resistance [[ increases | (decreases) ]].
+
+
+## <span style="color: blue">Piezoresistive Example: Gold Wire</span>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+Let's put numbers on the piezoresistive effect: we **calculate the resistance of two thin gold wires** on a thin membrane (PDMS) and compare it with the measurement.
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">1 · The formula</div>
+</div>
+
+<div style="border-left:6px solid #7c3aed; background:#f5f3ff; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+<div style="text-align:center; font-size:2em; font-weight:bold; margin:6px 0 12px 0;"><i>R</i> = <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:3px solid #1f2937; padding:0 10px;"><span style="color:#7c3aed;"><i>ρ</i></span> · <span style="color:#2563eb;"><i>l</i></span></span><span style="display:block; padding:0 10px;"><span style="color:#16a34a;"><i>b</i></span> · <span style="color:#ea580c;"><i>h</i></span></span></span></div>
+<div style="display:flex; flex-wrap:wrap; gap:10px 22px; justify-content:center; font-size:0.95em;">
+<div><b style="color:#7c3aed;"><i>ρ</i></b> = resistivity (specific resistance)</div>
+<div><b style="color:#2563eb;"><i>l</i></b> = length</div>
+<div><b style="color:#16a34a;"><i>b</i></b> = width</div>
+<div><b style="color:#ea580c;"><i>h</i></b> = thickness</div>
+</div>
+</div>
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">2 · The two wires</div>
+<div>Both are thin gold wires in a meander shape. Only the length (and the membrane thickness) differs.</div>
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:1.2em 0;">
+<div style="flex:1; min-width:220px; border-top:6px solid #2563eb; background:#dbeafe; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; font-size:1.2em; color:#1d4ed8;">Short wire</div>
+Wire length: <b>29 mm</b><br>PDMS layer: <b>40 µm</b>
+</div>
+<div style="flex:1; min-width:220px; border-top:6px solid #ea580c; background:#ffedd5; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; font-size:1.2em; color:#c2410c;">Long wire</div>
+Wire length: <b>48 mm</b><br>PDMS layer: <b>20 µm</b>
+</div>
+</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/gold2948.png" alt="Gold meander wires of 29 mm and 48 mm on a PDMS membrane" style="max-width:620px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://doi.org/10.3390/membranes13050508" target="_blank"><i>Gold meander wires of 29 mm and 48 mm on a PDMS membrane</i></a></div></div>
+
+
+**Think first:** Both wires have the same width and thickness, but one is 29 mm long and the other 48 mm. Which wire has the larger resistance?
+
+[[ the short wire | (the long wire) | both the same ]]
+[[?]] Look at the formula: where does the length *l* sit?
+*****************************************************************
+
+In the formula, the length *l* is in the numerator, so the resistance grows with the length. The **longer wire** has the larger resistance.
+
+*****************************************************************
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">3 · Calculate</div>
+<div>The values for gold (Au):</div>
+</div>
+
+| Quantity | Meaning | Value |
+|---|---|---|
+| ρ | resistivity (specific resistance) | 2.44 · 10<sup>-8</sup> Ω·m |
+| l | length | 2.9 cm or 4.8 cm |
+| b | width | 0.5 mm |
+| h | thickness | 409 nm |
+
+<div style="border-left:6px solid #0284c7; background:#e0f2fe; color:#1f2937; border-radius:8px; padding:10px 16px; margin:1em 0;">
+<div style="font-weight:bold; color:#0369a1;">Convert to meters first</div>
+<i>l</i> = 2.9 cm = 0.029 m (or 4.8 cm = 0.048 m)<br>
+<i>b</i> = 0.5 mm = 0.0005 m<br>
+<i>h</i> = 409 nm = 409 · 10<sup>-9</sup> m
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:1.2em 0;">
+<div style="flex:1; min-width:260px; border:3px solid #2563eb; background:#eff6ff; color:#1f2937; border-radius:12px; padding:10px 16px;">
+<div style="font-weight:bold; color:#1d4ed8;">Short wire (29 mm)</div>
+<i>R</i> = (2.44 · 10<sup>-8</sup> · 0.029) / (0.0005 · 409 · 10<sup>-9</sup>)<br>
+<i>R</i> ≈ <b style="font-size:1.3em;">3.5 Ω</b>
+</div>
+<div style="flex:1; min-width:260px; border:3px solid #ea580c; background:#fff7ed; color:#1f2937; border-radius:12px; padding:10px 16px;">
+<div style="font-weight:bold; color:#c2410c;">Long wire (48 mm)</div>
+<i>R</i> = (2.44 · 10<sup>-8</sup> · 0.048) / (0.0005 · 409 · 10<sup>-9</sup>)<br>
+<i>R</i> ≈ <b style="font-size:1.3em;">5.73 Ω</b>
+</div>
+</div>
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">4 · Calculated and measured</div>
+<div>The two wires were also measured. Switch between the table and the chart with the button.</div>
+</div>
+
+<!-- data-show data-title="Resistance of the two gold wires" data-ylabel="resistance in Ohm" -->
+| Wire | Calculated R in Ohm | Measured R in Ohm |
+| --- | ---: | ---: |
+| Short wire (29 mm) | 3.5 | 11 |
+| Long wire (48 mm) | 5.73 | 14 |
+
+In both cases the **longer wire has the larger resistance**. The calculation uses pure gold and the dimensions from the table above.
+
+**Check yourself:** Which value is the calculated resistance of the short wire?
+
+[[ 1.1 Ω | (3.5 Ω) | 11 Ω ]]
+[[?]] One of these values was measured, not calculated.
+*****************************************************************
+
+The formula gives about **3.5 Ω**. The measured value for this wire is 11 Ω.
+
+*****************************************************************
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">5 · Heating the wires</div>
+<div>A current was sent through each wire and a thermal camera measured the wire temperature.</div>
+</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/gold.heat.png" alt="Thermal images of the short wire (11 Ohm) and the long wire (14 Ohm)" style="max-width:700px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://doi.org/10.3390/membranes13050508" target="_blank"><i>Thermal images of the short wire (11 Ohm) and the long wire (14 Ohm)</i></a></div></div>
+
+
+<!-- data-show data-title="Wire temperature at different currents (approx.)" data-xlabel="current in A" data-ylabel="temperature in °C" -->
+| Current in A | Short wire (11 Ohm) | Long wire (14 Ohm) |
+| ---: | ---: | ---: |
+| 0.04 | 27 | 32 |
+| 0.1 | 82 | 90 |
+| 0.18 | 160 | 235 |
+
+At every current, the **long wire (14 Ω) gets hotter** than the short wire (11 Ω).
+
+<div style="border-left:6px solid #0284c7; background:#e0f2fe; color:#1f2937; border-radius:8px; padding:10px 16px; margin:1em 0;">
+<div style="font-weight:bold; color:#0369a1;">Why does a current heat a wire?</div>
+The heating power is <i>P</i> = <i>I</i><sup>2</sup> · <i>R</i>: the larger the resistance, the more heat the same current produces.
+</div>
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">6 · The source</div>
+<div>These wires come from a published study. The figure shows the real devices:</div>
+</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/gold.abcd.png" alt="Meander wires on PDMS membranes, optical images and 3D model" style="max-width:700px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://doi.org/10.3390/membranes13050508" target="_blank"><i>Photographs of freestanding PDMS membranes</i></a></div></div>
+
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">7 · What changes the resistance?</div>
+</div>
+
+<div style="border-left:6px solid #4f46e5; background:#e0e7ff; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+The piezoresistive effect is the <b>change of electrical resistance of a material due to applied mechanical stress</b>.
+</div>
+
+<div style="text-align:center; font-size:2em; font-weight:bold; margin:10px 0;"><i>R</i> = <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:3px solid #1f2937; padding:0 10px;"><span style="color:#dc2626;"><i>ρ</i></span> · <span style="color:#2563eb;"><i>l</i></span></span><span style="display:block; padding:0 10px;"><span style="color:#2563eb;"><i>b</i></span> · <span style="color:#2563eb;"><i>h</i></span></span></span></div>
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:1.2em 0;">
+<div style="flex:1; min-width:240px; border-top:6px solid #2563eb; background:#dbeafe; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; font-size:1.2em; color:#1d4ed8;">Metals</div>
+It is caused by <b style="color:#2563eb;">changes in geometry</b>: the length <i>l</i>, the width <i>b</i> and the thickness <i>h</i> change.
+</div>
+<div style="flex:1; min-width:240px; border-top:6px solid #dc2626; background:#fee2e2; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; font-size:1.2em; color:#b91c1c;">Semiconductors</div>
+<b style="color:#dc2626;">Additionally</b> by <b style="color:#dc2626;">changes in the specific resistance</b> <i>ρ</i>.
+</div>
+</div>
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/gold.membrane.png" alt="Membrane based sensor" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://www.researchgate.net/publication/228772019_A_survey-human_movement_tracking_and_stroke_rehabilitation" target="_blank"><i>Membrane based sensor</i></a></div></div>
+
+**Now you try:** Complete the sentences.
+
+In metals, the resistance changes because of changes in [[ (geometry) | the specific resistance ]]. In semiconductors, it changes additionally because of changes in [[ the geometry | (the specific resistance) ]].
+
+---
+
+
