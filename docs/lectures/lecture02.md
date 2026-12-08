@@ -662,3 +662,114 @@ A pyroelectric detector contains a <b>cap with an infrared broadband filter</b>,
 - [( )] temperature → polarization change
 - [(X)] temperature → strain → polarization change
 - [( )] force → polarization change
+
+---
+
+## <span style="color: blue">Piezoresistive Phenomenon</span>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+<div style="border-left:6px solid #4f46e5; background:#e0e7ff; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+The <b>piezoresistive effect</b> is a <b style="color:#dc2626;">change in the electrical resistivity</b> of a semiconductor or metal <b style="color:#dc2626;">when mechanical strain is applied</b>.
+</div>
+
+In contrast to the piezoelectric effect:
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:1em 0;">
+<div style="flex:1; min-width:240px; border-top:6px solid #2563eb; background:#dbeafe; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; font-size:1.2em; color:#1d4ed8;">Piezoelectric</div>
+A mechanical force produces an <b>electric charge</b>, so an electric potential appears.
+</div>
+<div style="flex:1; min-width:240px; border-top:6px solid #4f46e5; background:#e0e7ff; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; font-size:1.2em; color:#4338ca;">Piezoresistive</div>
+Mechanical strain changes <b>only the electrical resistance</b>, not the electric potential.
+</div>
+</div>
+
+<div style="border:4px solid #4f46e5; border-radius:20px; padding:12px 14px; margin:1.5em 0; text-align:center;">
+<div style="width:100%; white-space:nowrap; font-size:0;">
+<div style="display:inline-block; vertical-align:middle; width:46%; box-sizing:border-box; white-space:normal; font-size:clamp(12px,2vw,16px); border:3px solid #2563eb; color:#1f2937; padding:10px 6px;">Resistors made of piezoresistive material are commonly used to <b>measure mechanical stresses</b></div>
+<div style="display:inline-block; vertical-align:middle; width:10%;"><div style="height:26px; width:80%; margin:0 auto; background:#2563eb; clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div></div>
+<div style="display:inline-block; vertical-align:middle; width:40%; box-sizing:border-box; white-space:normal; font-size:clamp(12px,2vw,16px); border:3px solid #2563eb; color:#1f2937; padding:10px 6px;">This is the <b>simplest form</b> of piezoresistive devices</div>
+</div>
+</div>
+
+<div style="border-left:6px solid #7c3aed; background:#ede9fe; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+<b>Strain gauge</b> (tense resistor): a resistor whose resistance changes depending on its deformation.
+</div>
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/strain.png" alt="Strain" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="(https://emad-sedky.blogspot.com/2011/09/piezoresistive-strain-gauge-sensors.html)" target="_blank"><i>Strain gauge (metal)</i></a></div></div>
+
+
+**Check yourself:** A resistor whose resistance changes depending on its deformation is called a strain ... (one word)
+
+[[gauge]]
+[[?]] It starts with "g".
+
+<div style="font-weight:bold; font-size:1.2em; color:#4338ca; margin-top:1.5em;">Examples</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:1em 0;">
+<div style="flex:1; min-width:200px; border-top:6px solid #475569; background:#f1f5f9; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; color:#334155; margin-bottom:6px;">Metals</div>
+<span style="display:inline-block; background:#fff; color:#1f2937; border:2px solid #475569; border-radius:20px; padding:4px 14px; margin:4px 4px 4px 0; font-weight:bold;">Ni</span> <span style="display:inline-block; background:#fff; color:#1f2937; border:2px solid #475569; border-radius:20px; padding:4px 14px; margin:4px 4px 4px 0; font-weight:bold;">Pt</span> <span style="display:inline-block; background:#fff; color:#1f2937; border:2px solid #475569; border-radius:20px; padding:4px 14px; margin:4px 4px 4px 0; font-weight:bold;">Au</span>
+</div>
+<div style="flex:1; min-width:200px; border-top:6px solid #0d9488; background:#f0fdfa; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; color:#0f766e; margin-bottom:6px;">Semiconductors</div>
+<span style="display:inline-block; background:#fff; color:#1f2937; border:2px solid #0d9488; border-radius:20px; padding:4px 14px; margin:4px 4px 4px 0; font-weight:bold;">Si</span> <span style="display:inline-block; background:#fff; color:#1f2937; border:2px solid #0d9488; border-radius:20px; padding:4px 14px; margin:4px 4px 4px 0; font-weight:bold;">Ge</span>
+</div>
+<div style="flex:1; min-width:200px; border-top:6px solid #ea580c; background:#fff7ed; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; color:#c2410c; margin-bottom:6px;">Also listed</div>
+<span style="display:inline-block; background:#fff; color:#1f2937; border:2px solid #ea580c; border-radius:20px; padding:4px 14px; margin:4px 4px 4px 0; font-weight:bold;">ZnO</span>
+</div>
+</div>
+
+<div style="border:3px solid #16a34a; background:#f0fdf4; color:#1f2937; border-radius:12px; padding:10px 18px; margin:1.2em 0;">
+<b style="color:#15803d;">✓ Used in pressure and acceleration sensors</b>
+</div>
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">Piezoresistive phenomenon in metals</div>
+</div>
+
+**Think first:** A thin metal strain gauge is stretched. What do you expect to happen to its electrical resistance?
+
+[[ goes down | (goes up) | stays the same ]]
+[[?]] Think about what stretching does to the length and the thickness of the conductor.
+*****************************************************************
+
+When the conductive elements of the strain gauge are stretched, their **length increases** and their **cross section decreases**. This **increases the resistance** of the strain gauge.
+
+*****************************************************************
+
+<div style="border-left:6px solid #4f46e5; background:#e0e7ff; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+When the conductive elements of the strain gauge are <b>stretched</b>, their <b>length increases</b> and the <b>cross section decreases</b>, which <b>increases the resistance</b> of the strain gauge, and when <b>compressed</b>, it <b>decreases</b>.
+</div>
+
+![Strain Gauge](../Images/gauge.gif "[Strain Gauge](https://en.wikipedia.org/wiki/Strain_gauge#/media/File:Strain_gauge.svg)")
+
+
+<div style="max-width:560px; margin:1.5em auto;">
+<div style="width:100%; white-space:nowrap; font-size:0; margin-bottom:14px;">
+<div style="display:inline-block; vertical-align:middle; width:34%; box-sizing:border-box; white-space:normal; font-size:clamp(13px,2.2vw,18px); border:3px solid #dc2626; border-radius:14px; color:#1f2937; padding:12px 4px; text-align:center;">Tension</div>
+<div style="display:inline-block; vertical-align:middle; width:14%;"><div style="height:24px; width:70%; margin:0 auto; background:#111827; clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div></div>
+<div style="display:inline-block; vertical-align:middle; width:52%; white-space:normal; font-size:clamp(13px,2.2vw,18px); color:#1f2937;"><span style="display:inline-block; vertical-align:middle;">Resistance</span> <span style="display:inline-block; vertical-align:middle; width:30px; height:50px; background:#dc2626; clip-path:polygon(28% 100%,72% 100%,72% 45%,100% 45%,50% 0,0 45%,28% 45%);"></span></div>
+</div>
+<div style="width:100%; white-space:nowrap; font-size:0;">
+<div style="display:inline-block; vertical-align:middle; width:34%; box-sizing:border-box; white-space:normal; font-size:clamp(13px,2.2vw,18px); border:3px solid #111827; border-radius:14px; color:#1f2937; padding:12px 4px; text-align:center;">Compression</div>
+<div style="display:inline-block; vertical-align:middle; width:14%;"><div style="height:24px; width:70%; margin:0 auto; background:#111827; clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div></div>
+<div style="display:inline-block; vertical-align:middle; width:52%; white-space:normal; font-size:clamp(13px,2.2vw,18px); color:#1f2937;"><span style="display:inline-block; vertical-align:middle;">Resistance</span> <span style="display:inline-block; vertical-align:middle; width:30px; height:50px; background:#3b82f6; clip-path:polygon(28% 0,72% 0,72% 55%,100% 55%,50% 100%,0 55%,28% 55%);"></span></div>
+</div>
+</div>
+
+<div style="border-left:6px solid #0284c7; background:#e0f2fe; color:#1f2937; border-radius:8px; padding:10px 16px; margin:1em 0;">
+<div style="font-weight:bold; color:#0369a1;">Why does this work?</div>
+The resistance of a conductor depends on its length <i>L</i> and its cross section <i>A</i>:
+<div style="text-align:center; font-size:1.6em; font-weight:bold; margin:8px 0;"><i>R</i> = <i>ρ</i> · <i>L</i> / <i>A</i></div>
+Stretching makes <i>L</i> larger and <i>A</i> smaller, so <i>R</i> goes up. Compressing does the opposite. (<i>ρ</i> is the specific resistance of the material.)
+</div>
+
+**Now you try:** Complete the rule for a metal strain gauge.
+
+When the conductive elements are stretched, their length [[ (increases) | decreases ]] and their cross section [[ increases | (decreases) ]]. As a result, the resistance [[ (increases) | decreases ]]. When the gauge is compressed, the resistance [[ increases | (decreases) ]].
