@@ -943,4 +943,263 @@ In metals, the resistance changes because of changes in [[ (geometry) | the spec
 
 ---
 
+## <span style="color: blue">Seebeck Effect</span>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+The Seebeck effect turns a **temperature difference into a voltage**. On this page: the definition, the mechanism behind it, and its simplest application, the **thermocouple**.
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">1 · What is the Seebeck effect?</div>
+</div>
+
+<div style="border-left:6px solid #dc2626; background:#fef2f2; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+Take an <b>open electrical circuit</b> made of several <b>dissimilar conductors</b>. One contact is heated to the temperature <b style="color:#dc2626;">T<sub>1</sub> (hot joint)</b>, the other one stays cold at <b style="color:#2563eb;">T<sub>2</sub> (cold joint)</b>. If <b>T<sub>1</sub> ≠ T<sub>2</sub></b>, a <b>thermo-EMF α</b> arises at the ends of the circuit.
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:1.2em 0;">
+<div style="flex:1; min-width:200px; border-top:6px solid #dc2626; background:#fee2e2; color:#1f2937; border-radius:10px; padding:10px 16px; text-align:center;">
+<div style="font-weight:bold; color:#b91c1c;">Open circuit</div>
+T<sub>1</sub> ≠ T<sub>2</sub><br>↓<br><b>thermo-EMF</b> arises
+</div>
+<div style="flex:1; min-width:200px; border-top:6px solid #2563eb; background:#dbeafe; color:#1f2937; border-radius:10px; padding:10px 16px; text-align:center;">
+<div style="font-weight:bold; color:#1d4ed8;">Closed contacts</div>
+circuit is closed<br>↓<br>an <b>electric current</b> appears
+</div>
+<div style="flex:1; min-width:200px; border-top:6px solid #16a34a; background:#dcfce7; color:#1f2937; border-radius:10px; padding:10px 16px; text-align:center;">
+<div style="font-weight:bold; color:#15803d;">Simplest case</div>
+two different conductors<br>↓<br>called a <b>thermocouple</b>
+</div>
+</div>
+
+<div style="border-left:6px solid #0284c7; background:#e0f2fe; color:#1f2937; border-radius:8px; padding:10px 16px; margin:1em 0;">
+<div style="font-weight:bold; color:#0369a1;">What does "thermo-EMF" mean?</div>
+<b>EMF</b> = electromotive force. The thermo-EMF is the <b>voltage generated</b> when there is a temperature difference between two junctions of different conductors or semiconductors. The effect was discovered in <b>1821</b> by Thomas John Seebeck.
+</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/seebeck1.png" alt="Seebeck effect" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://physics.aps.org/articles/v13/137" target="_blank"><i>Seebeck effect</i></a></div></div>
+
+
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">2 · How does it work?</div>
+<div>The slide explains the mechanism with a <b>homogeneous semiconductor</b>, for example an <b>n-type</b> one.</div>
+</div>
+
+<div style="margin:1.4em auto; max-width:640px; color:#1f2937;">
+<div style="text-align:center; font-weight:bold; margin-bottom:6px;">Homogeneous n-type semiconductor</div>
+<div style="display:flex; border-radius:10px; overflow:hidden; border:2px solid #475569;">
+<div style="flex:none; width:100px; background:#fecaca; text-align:center; padding:8px 4px;"><div style="font-weight:bold; color:#b91c1c;">T<sub>1</sub> (hot)</div><div style="font-size:1.5em; font-weight:bold; color:#b91c1c;">+</div><div style="font-size:0.8em;">positive charge</div></div>
+<div style="flex:1; background:linear-gradient(to right,#fecaca,#bfdbfe); display:flex; align-items:center; justify-content:center; text-align:center; font-size:0.9em; padding:8px;">free carriers (electrons) move mostly from hot to cold</div>
+<div style="flex:none; width:100px; background:#bfdbfe; text-align:center; padding:8px 4px;"><div style="font-weight:bold; color:#1d4ed8;">T<sub>2</sub> (cold)</div><div style="font-size:1.5em; font-weight:bold; color:#1d4ed8;">−</div><div style="font-size:0.8em;">negative charge</div></div>
+</div>
+<div style="display:flex; align-items:center; gap:14px; margin-top:14px;">
+<div style="flex:none; width:90px; height:34px; background:#dc2626; clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div>
+<div><b style="color:#b91c1c;">Free charge carrier flow</b>, caused by the temperature gradient (Grad T)</div>
+</div>
+<div style="display:flex; align-items:center; gap:14px; margin-top:10px;">
+<div style="flex:none; width:90px; height:34px; background:#2563eb; clip-path:polygon(100% 28%,38% 28%,38% 0,0 50%,38% 100%,38% 72%,100% 72%);"></div>
+<div><b style="color:#1d4ed8;">Counter flow</b> of charge carriers, caused by the electric field E of the charge separation</div>
+</div>
+</div>
+
+<div style="display:flex; align-items:center; gap:14px; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="flex:none; width:36px; height:36px; border-radius:50%; background:#4f46e5; color:#fff; font-weight:bold; text-align:center; line-height:36px;">1</div><div>Free charge carriers at the <b style="color:#dc2626;">hot spot</b> have <b>higher energies and velocities</b> than at the <b style="color:#2563eb;">cold spot</b>.</div></div>
+
+<div style="display:flex; align-items:center; gap:14px; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="flex:none; width:36px; height:36px; border-radius:50%; background:#4f46e5; color:#fff; font-weight:bold; text-align:center; line-height:36px;">2</div><div>The <b>concentration</b> of free charge carriers in a semiconductor depends strongly on temperature: at the hot spot it is <b>much higher</b> than at the cold spot.</div></div>
+
+<div style="display:flex; align-items:center; gap:14px; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="flex:none; width:36px; height:36px; border-radius:50%; background:#4f46e5; color:#fff; font-weight:bold; text-align:center; line-height:36px;">3</div><div>So the flow of electrons <b>from hot to cold</b> is larger than the flow from cold to hot. The ends of the semiconductor become <b>oppositely charged</b>.</div></div>
+
+<div style="display:flex; align-items:center; gap:14px; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="flex:none; width:36px; height:36px; border-radius:50%; background:#4f46e5; color:#fff; font-weight:bold; text-align:center; line-height:36px;">4</div><div>A <b style="color:#2563eb;">negative charge</b> of excess electrons collects at the <b style="color:#2563eb;">cold end</b>. An uncompensated <b style="color:#dc2626;">positive charge</b> of ionized donors forms at the <b style="color:#dc2626;">hot end</b>.</div></div>
+
+<div style="display:flex; align-items:center; gap:14px; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="flex:none; width:36px; height:36px; border-radius:50%; background:#4f46e5; color:#fff; font-weight:bold; text-align:center; line-height:36px;">5</div><div>This charge separation creates an <b>electric field</b> and a <b>counter flow</b> of charge carriers.</div></div>
+
+<div style="border:3px solid #16a34a; background:#f0fdf4; color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.4em 0;">
+<div style="font-weight:bold; font-size:1.2em; color:#15803d;">Equilibrium</div>
+The state of equilibrium is reached when <b>both flows are equal</b>: the flow caused by the temperature gradient and the flow caused by the electric field of the separated charges.
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:1.2em 0;">
+<div style="flex:1; min-width:240px; border-top:6px solid #7c3aed; background:#f5f3ff; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; font-size:1.2em; color:#6d28d9;">Volumetric thermo-EMF</div>
+The thermo-EMF that has settled in the state of equilibrium.
+</div>
+<div style="flex:1; min-width:240px; border-top:6px solid #ea580c; background:#fff7ed; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; font-size:1.2em; color:#c2410c;">Differential thermo-EMF <i>α</i><sub>T</sub></div>
+The volumetric thermo-EMF <b>per unit temperature difference</b>.
+</div>
+</div>
+
+<div style="border-left:6px solid #4f46e5; background:#eef2ff; color:#1f2937; border-radius:8px; padding:8px 16px; margin:1.6em 0 0 0;">
+<div style="font-weight:bold; font-size:1.2em; color:#4338ca;">Check yourself</div>
+</div>
+
+In the n-type semiconductor, which end collects the **negative** charge?
+
+[[ the hot end | (the cold end) ]]
+[[?]] The electrons move from the hot spot to the cold spot.
+*****************************************************************
+
+The electrons flow mostly from hot to cold, so the **cold end** becomes negative and the hot end positive.
+
+*****************************************************************
+
+When is the state of equilibrium reached?
+
+[[ when the temperature is the same everywhere | (when both flows are equal) | when no charge carriers are left ]]
+[[?]] Two flows act against each other: one from the temperature gradient, one from the electric field.
+*****************************************************************
+
+In equilibrium the flow caused by the temperature gradient and the counter flow caused by the electric field are **equal**.
+
+*****************************************************************
+
+The thermo-EMF per unit temperature difference is called the
+
+[[ volumetric | (differential) | integral ]] thermo-EMF *α*<sub>T</sub>.
+[[?]] "Per unit" means: divided by the temperature difference.
+*****************************************************************
+
+The **differential thermo-EMF α<sub>T</sub>** is the volumetric thermo-EMF per unit temperature difference.
+
+*****************************************************************
+
+The simplest circuit of two different conductors is called a (one word):
+
+[[thermocouple]]
+[[?]] It starts with "thermo" and ends with "couple".
+*****************************************************************
+
+A **thermocouple**: the next sections show how it works as a temperature sensor.
+
+*****************************************************************
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">3 · The thermocouple: a simple temperature sensor</div>
+</div>
+
+<div style="text-align:center;">
+
+![The thermocouple: a simple temperature sensor](../Images/candle.gif "[The thermocouple: a simple temperature sensor](https://espaciodecesar.com/2016/09/14/como-generar-electricidad-con-calor-efecto-seebeck/)")
+
+</div>
+
+
+
+
+<div style="border-left:6px solid #4f46e5; background:#e0e7ff; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+A thermocouple <b>consists of two wires made of different metals</b>. The two wires are <b>bonded or welded together</b> and form a <b>joint</b>.
+</div>
+
+<div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px; margin:1.2em 0; color:#1f2937;">
+<div style="border:3px solid #dc2626; background:#fef2f2; border-radius:10px; padding:8px 14px; text-align:center;"><b style="color:#b91c1c;">Temperature changes</b><br>at the joint</div>
+<div style="font-size:1.8em; font-weight:bold;">→</div>
+<div style="border:3px solid #4f46e5; background:#eef2ff; border-radius:10px; padding:8px 14px; text-align:center;"><b style="color:#4338ca;">The thermocouple reacts</b><br>by generating a voltage</div>
+<div style="font-size:1.8em; font-weight:bold;">→</div>
+<div style="border:3px solid #2563eb; background:#eff6ff; border-radius:10px; padding:8px 14px; text-align:center;"><b style="color:#1d4ed8;">Voltage ∝ temperature change</b><br>proportional in magnitude</div>
+</div>
+
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/seebeck2.jpeg" alt="Thermocouple sketch, real sensor and linear graph of U_T against T2 - T1" style="max-width:700px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><i>Thermocouple: sketch, real sensor and the linear dependence</i></div></div>
+
+
+<div style="border-left:6px solid #7c3aed; background:#f5f3ff; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+<div style="font-weight:bold; color:#6d28d9; text-align:center;">Voltmeter data</div>
+<div style="text-align:center; font-size:2em; font-weight:bold; margin:6px 0 12px 0;"><i>U</i><sub>T</sub> = <span style="color:#7c3aed;"><i>α</i><sub>T</sub></span> · (<span style="color:#dc2626;"><i>T</i><sub>2</sub></span> − <span style="color:#2563eb;"><i>T</i><sub>1</sub></span>)</div>
+<div style="display:flex; flex-wrap:wrap; gap:10px 22px; justify-content:center; font-size:0.95em;">
+<div><b><i>U</i><sub>T</sub></b> = thermo voltage shown by the meter</div>
+<div><b style="color:#7c3aed;"><i>α</i><sub>T</sub></b> = relative specific thermopower</div>
+<div><b><i>T</i><sub>2</sub> − <i>T</i><sub>1</sub></b> = temperature difference</div>
+</div>
+</div>
+
+The graph on the slide shows the same thing: **U<sub>T</sub> grows in a straight line with T<sub>2</sub> − T<sub>1</sub>.**
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:1.2em 0;">
+<div style="flex:1; min-width:240px; border-top:6px solid #2563eb; background:#dbeafe; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; font-size:1.2em; color:#1d4ed8;">Connected to a circuit</div>
+The amount of voltage generated is <b>displayed on the scale</b> of the measuring instrument.
+</div>
+<div style="flex:1; min-width:240px; border-top:6px solid #16a34a; background:#dcfce7; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; font-size:1.2em; color:#15803d;">From voltage to temperature</div>
+The meter data can be <b>converted to a temperature</b> using a table. On some instruments the scale is <b>calibrated directly in degrees</b>.
+</div>
+</div>
+
+**Try it:** A nickel-chromium / nickel thermocouple has a sensitivity of about 40 µV/°C. The temperature difference is 100 °C. How many **millivolts (mV)** does the voltmeter show? (just the number)
+
+[[4]]
+[[?]] 40 µV · 100 = 4000 µV. And 1000 µV = 1 mV.
+*****************************************************************
+
+U<sub>T</sub> ≈ 40 µV/°C · 100 °C = 4000 µV = **4 mV**.
+
+*****************************************************************
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">4 · Thermocouples in practice</div>
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:1.2em 0;">
+<div style="flex:1; min-width:220px; border-top:6px solid #dc2626; background:#fee2e2; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; color:#b91c1c;">High temperatures</div>
+Thermocouples are often used to measure <b>high temperatures</b>.
+</div>
+<div style="flex:1; min-width:220px; border-top:6px solid #2563eb; background:#dbeafe; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; color:#1d4ed8;">Two junctions</div>
+Two dissimilar electrical conductors form <b>electrical junctions at differing temperatures</b>.
+</div>
+<div style="flex:1; min-width:220px; border-top:6px solid #16a34a; background:#dcfce7; color:#1f2937; border-radius:10px; padding:10px 16px;">
+<div style="font-weight:bold; color:#15803d;">Cold junction compensation</div>
+The temperature of one junction is <b>held constant</b> or <b>measured independently</b>.
+</div>
+</div>
+
+Why must the temperature of the second junction be held constant or measured?
+
+[[ because the voltage depends only on the first junction | (because the voltage depends on the temperature difference) | because the wires would melt ]]
+[[?]] Look at the formula: U<sub>T</sub> = α<sub>T</sub> · (T<sub>2</sub> − T<sub>1</sub>).
+*****************************************************************
+
+The voltage depends on the **difference** between the two temperatures. To get the temperature of the measuring joint, you must know the other one.
+
+*****************************************************************
+
+<div style="border-left:6px solid #ea580c; background:#fff7ed; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
+<div style="font-weight:bold; font-size:1.2em; color:#c2410c;">Thermopile</div>
+A thermopile uses <b>many thermocouples electrically connected in series</b>, for sensitive measurements of <b>very small temperature differences</b>.
+</div>
+
+Why connect many thermocouples in series?
+
+[[ to measure very high temperatures | (to measure very small temperature differences) | to cool the joints ]]
+[[?]] Each thermocouple gives only a tiny voltage. In series, these voltages add up.
+*****************************************************************
+
+In series the small voltages add up, so even a **very small temperature difference** gives a measurable signal.
+
+*****************************************************************
+
+<div style="font-weight:bold; font-size:1.2em; color:#4338ca; margin:1.6em 0 0.4em 0;">Examples of thermocouples</div>
+
+| Thermocouple | Voltage range | Sensitivity |
+| --- | --- | --- |
+| Nickel-Chromium / Nickel | −6.458 mV (at −270 °C) to 52.410 mV (at 1300 °C) | ca. 40 µV/°C (above 0 °C) |
+| Iron / Copper-Nickel | −8.095 mV (at −210 °C) to 69.553 mV (at 1200 °C) | slightly higher sensitivity, less linear |
+| Platinum-Rhodium / Platinum | about 20 mV (at 1400 °C) | 5 … 12 µV/°C, depending on temperature |
+
+Switch to the chart to compare the voltage at the top of each range. Note: each one is at a different temperature.
+
+<!-- data-show data-title="Voltage at the upper end of the range" data-ylabel="voltage in mV" -->
+| Thermocouple | Voltage in mV |
+| --- | ---: |
+| Nickel-Chromium / Nickel (1300 °C) | 52.41 |
+| Iron / Copper-Nickel (1200 °C) | 69.553 |
+| Platinum-Rhodium / Platinum (1400 °C) | 20 |
+
+---
+
 
