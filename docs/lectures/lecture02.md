@@ -1202,4 +1202,196 @@ Switch to the chart to compare the voltage at the top of each range. Note: each 
 
 ---
 
+## <span style="color: blue">Peltier and Thomson Effects</span>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+<div style="background:linear-gradient(120deg,#4f46e5,#2563eb 55%,#0ea5e9); color:#fff; border-radius:16px; padding:16px 22px; margin:1em 0; box-shadow:0 4px 12px rgba(145, 73, 245, 0.7);">
+<div style="font-size:1.15em;">Two more thermoelectric effects:</div>
+<div style="margin-top:8px;"><span style="display:inline-block; background:rgba(255,255,255,0.22); border-radius:20px; padding:4px 14px; margin:3px 6px 3px 0;"><b>Peltier</b>: the opposite of Seebeck</span><span style="display:inline-block; background:rgba(255,255,255,0.22); border-radius:20px; padding:4px 14px; margin:3px 6px 3px 0;"><b>Thomson</b>: needs only one material</span></div>
+</div>
+
+<div style="background:linear-gradient(90deg,#4f46e5,#2563eb); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(79,70,229,0.35);">1 · Peltier effect (electrothermal effect)</div>
+
+<div style="text-align:center; white-space:nowrap; font-size:0; margin:1.2em 0;">
+<div style="display:inline-block; vertical-align:middle; width:38%; white-space:normal; font-size:clamp(12px,1.7vw,17px); background:linear-gradient(135deg,#fee2e2,#fecaca); border:2px solid #f87171; border-radius:14px; padding:12px 8px; color:#1f2937; box-shadow:0 3px 8px rgba(239,68,68,0.25);"><b style="color:#b91c1c; font-size:1.15em;">Seebeck</b><br>temperature difference<br>gives a <b>voltage</b></div>
+<div style="display:inline-block; vertical-align:middle; width:14%; height:44px; margin:0 1%; background:linear-gradient(90deg,#ef4444,#2563eb); clip-path:polygon(0 50%,24% 0,24% 30%,76% 30%,76% 0,100% 50%,76% 100%,76% 70%,24% 70%,24% 100%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:38%; white-space:normal; font-size:clamp(12px,1.7vw,17px); background:linear-gradient(135deg,#dbeafe,#bfdbfe); border:2px solid #60a5fa; border-radius:14px; padding:12px 8px; color:#1f2937; box-shadow:0 3px 8px rgba(37,99,235,0.25);"><b style="color:#1d4ed8; font-size:1.15em;">Peltier</b><br>current<br>gives a <b>heat transfer</b></div>
+</div>
+
+<div style="border-left:8px solid #2563eb; background:linear-gradient(90deg,#dbeafe,#f0f9ff); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+When <b>current passes through the contact</b> of two dissimilar semiconductors, or of a semiconductor and a metal, <b>heat is absorbed or released</b> in it, depending on the direction of the current.
+</div>
+
+<div style="border:3px dashed #94a3b8; background:#f8fafc; color:#475569; border-radius:12px; padding:18px; margin:1.2em 0; text-align:center;">📷 <b>PICTURE 21 </b>:  energy diagram "Semiconductor | Metal" + the Peltier graphic / module photo.</div>
+
+<div style="font-weight:bold; font-size:1.2em; color:#4338ca; margin:1.6em 0 0.4em 0;">What happens at an n-semiconductor / metal contact?</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:290px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#ef4444,#f97316); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.15em;">1 · Electrons: semiconductor → metal</div>
+<div style="padding:12px 16px;">
+<div style="position:relative; white-space:nowrap; font-size:0; height:64px; border-radius:10px; overflow:hidden; border:2px solid #64748b;">
+<div style="display:inline-block; vertical-align:top; width:50%; height:64px; line-height:64px; box-sizing:border-box; text-align:center; font-size:15px; font-weight:bold; color:#14532d; background:linear-gradient(90deg,#bbf7d0,#4ade80);">n-semiconductor</div><div style="display:inline-block; vertical-align:top; width:50%; height:64px; line-height:64px; box-sizing:border-box; text-align:center; font-size:15px; font-weight:bold; color:#334155; background:linear-gradient(90deg,#94a3b8,#e2e8f0);">metal</div>
+<div style="position:absolute; left:50%; top:50%; width:110px; height:110px; margin:-55px 0 0 -55px; border-radius:50%; background:radial-gradient(circle,rgba(239,68,68,0.9),rgba(239,68,68,0) 70%);"></div>
+</div>
+<div style="white-space:nowrap; font-size:0; margin:10px 0;">
+<div style="display:inline-block; vertical-align:middle; width:34px; height:34px; border-radius:50%; background:#1f2937; color:#fff; font-weight:bold; font-size:14px; text-align:center; line-height:34px;">e⁻</div>
+<div style="display:inline-block; vertical-align:middle; width:90px; height:30px; margin:0 12px; background:linear-gradient(90deg,#f97316,#dc2626); clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:calc(100% - 160px); white-space:normal; font-size:14px;">from <b>higher</b> to <b>lower</b> energy</div>
+</div>
+The electrons give their <b>excess energy to the crystal lattice</b> in the contact zone as <b>heat</b>.
+<div style="margin-top:10px; text-align:center; font-weight:bold; font-size:1.2em; color:#b91c1c;">🔥 the contact is heated</div>
+</div>
+</div>
+<div style="flex:1; min-width:290px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#2563eb,#0ea5e9); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.15em;">2 · Reverse direction: metal → semiconductor</div>
+<div style="padding:12px 16px;">
+<div style="position:relative; white-space:nowrap; font-size:0; height:64px; border-radius:10px; overflow:hidden; border:2px solid #64748b;">
+<div style="display:inline-block; vertical-align:top; width:50%; height:64px; line-height:64px; box-sizing:border-box; text-align:center; font-size:15px; font-weight:bold; color:#14532d; background:linear-gradient(90deg,#bbf7d0,#4ade80);">n-semiconductor</div><div style="display:inline-block; vertical-align:top; width:50%; height:64px; line-height:64px; box-sizing:border-box; text-align:center; font-size:15px; font-weight:bold; color:#334155; background:linear-gradient(90deg,#94a3b8,#e2e8f0);">metal</div>
+<div style="position:absolute; left:50%; top:50%; width:110px; height:110px; margin:-55px 0 0 -55px; border-radius:50%; background:radial-gradient(circle,rgba(37,99,235,0.9),rgba(37,99,235,0) 70%);"></div>
+</div>
+<div style="white-space:nowrap; font-size:0; margin:10px 0;">
+<div style="display:inline-block; vertical-align:middle; width:34px; height:34px; border-radius:50%; background:#1f2937; color:#fff; font-weight:bold; font-size:14px; text-align:center; line-height:34px;">e⁻</div>
+<div style="display:inline-block; vertical-align:middle; width:90px; height:30px; margin:0 12px; background:linear-gradient(90deg,#0ea5e9,#2563eb); clip-path:polygon(100% 28%,38% 28%,38% 0,0 50%,38% 100%,38% 72%,100% 72%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:calc(100% - 160px); white-space:normal; font-size:14px;">from <b>lower</b> to <b>higher</b> energy</div>
+</div>
+The missing energy is <b>taken from the crystal lattice</b> in the contact zone.
+<div style="margin-top:10px; text-align:center; font-weight:bold; font-size:1.2em; color:#1d4ed8;">❄️ the contact is cooled</div>
+</div>
+</div>
+</div>
+
+Electrons pass from the **metal into the semiconductor**. What happens to the contact?
+
+[[ it is heated | (it is cooled) | nothing changes ]]
+[[?]] The electrons go to higher energy levels. Where does the missing energy come from?
+*****************************************************************
+
+The electrons need extra energy, and it is taken from the crystal lattice. The contact is **cooled**. With the opposite current direction, it is heated.
+
+*****************************************************************
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.4em 0; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="font-weight:bold; font-size:1.1em; color:#6d28d9; text-align:center;">How much heat?</div>
+<div style="text-align:center; font-size:1.7em; font-weight:bold; margin:8px 0 12px 0;"><i>Q</i> = <span style="color:#7c3aed;">Π<sub>AB</sub></span> · <i>I</i> · <i>t</i> = (<span style="color:#7c3aed;">Π<sub>A</sub></span> − <span style="color:#7c3aed;">Π<sub>B</sub></span>) · <i>I</i> · <i>t</i>,<span style="margin-left:1.2em;"><span style="color:#7c3aed;">Π</span> = <i>α</i> · <i>T</i></span></div>
+<div style="text-align:center; font-size:0.95em;">
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>Q</i></b> = heat released or absorbed</span>
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>I</i></b> = current</span>
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>t</i></b> = time the current flows</span>
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#7c3aed;">Π</b> = Peltier coefficient</span>
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>α</i></b> = thermo-EMF coefficient</span>
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>T</i></b> = absolute temperature in K</span>
+</div>
+</div>
+
+The heat Q is **proportional to the current I and to the time t**. The Peltier coefficient Π depends on the **nature of the contacting materials, the temperature and the current direction**.
+
+The same current flows for the same time, but the current is **doubled**. What happens to the heat Q?
+
+[[ it is halved | it stays the same | (it is doubled) ]]
+[[?]] Q is proportional to I.
+*****************************************************************
+
+Q = Π · I · t: twice the current gives **twice the heat**.
+
+*****************************************************************
+
+<div style="background:linear-gradient(90deg,#16a34a,#0d9488); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(22,163,74,0.35);">2 · Thomson effect</div>
+
+<div style="border-left:8px solid #16a34a; background:linear-gradient(90deg,#dcfce7,#f0fdf4); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+Take a <b>homogeneous, non-uniformly heated</b> semiconductor or conductor with a <b>direct current</b> flowing through it. In addition to the <b>Joule-Lenz heat</b>, extra <b style="color:#15803d;">Thomson heat</b> is released or absorbed in the volume, depending on the direction of the current.
+</div>
+
+<div style="margin:1.4em auto; max-width:660px; color:#1f2937; text-align:center;">
+<div style="white-space:nowrap; font-size:0; margin-bottom:8px;">
+<div style="display:inline-block; vertical-align:middle; width:44px; height:44px; border-radius:50%; background:linear-gradient(135deg,#6366f1,#2563eb); color:#fff; font-weight:bold; font-size:20px; line-height:44px; text-align:center; box-shadow:0 2px 6px rgba(37,99,235,0.5);">I</div>
+<div style="display:inline-block; vertical-align:middle; width:calc(100% - 56px); margin-left:12px; height:36px; background:linear-gradient(90deg,#6366f1,#2563eb); clip-path:polygon(0 30%,92% 30%,92% 0,100% 50%,92% 100%,92% 70%,0 70%);"></div>
+</div>
+<div style="white-space:nowrap; font-size:0; height:70px; border-radius:12px; overflow:hidden; border:2px solid #475569; background:linear-gradient(90deg,#93c5fd,#fecaca,#f87171); box-shadow:0 3px 8px rgba(0,0,0,0.2);">
+<div style="display:inline-block; vertical-align:top; width:20%; height:66px; line-height:66px; box-sizing:border-box; padding-left:14px; text-align:left; font-size:16px; font-weight:bold; color:#1e3a8a;">colder</div><div style="display:inline-block; vertical-align:top; width:60%; height:66px; line-height:66px; box-sizing:border-box; text-align:center; font-size:16px; font-weight:bold;">one homogeneous material</div><div style="display:inline-block; vertical-align:top; width:20%; height:66px; line-height:66px; box-sizing:border-box; padding-right:14px; text-align:right; font-size:16px; font-weight:bold; color:#7f1d1d;">hotter</div>
+</div>
+<div style="white-space:nowrap; font-size:0; margin-top:12px; text-align:center;">
+<div style="display:inline-block; width:42px; height:42px; margin:0 9%; border-radius:50%; background:radial-gradient(circle,#fdba74,#f97316); color:#fff; font-weight:bold; font-size:16px; line-height:42px; box-shadow:0 0 14px #fb923c;">Q</div><div style="display:inline-block; width:42px; height:42px; margin:0 9%; border-radius:50%; background:radial-gradient(circle,#fdba74,#f97316); color:#fff; font-weight:bold; font-size:16px; line-height:42px; box-shadow:0 0 14px #fb923c;">Q</div><div style="display:inline-block; width:42px; height:42px; margin:0 9%; border-radius:50%; background:radial-gradient(circle,#fdba74,#f97316); color:#fff; font-weight:bold; font-size:16px; line-height:42px; box-shadow:0 0 14px #fb923c;">Q</div>
+</div>
+<div style="font-size:0.9em; margin-top:8px;"><b style="color:#c2410c;">Q</b> = Thomson heat, released or absorbed along the whole material</div>
+</div>
+
+<div style="text-align:center; white-space:nowrap; font-size:0; margin:1.4em 0;">
+<div style="display:inline-block; vertical-align:middle; width:25%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#fee2e2,#fecaca); border:2px solid #f87171; border-radius:14px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(239,68,68,0.25);"><b style="color:#b91c1c;">temperature gradient</b></div>
+<div style="display:inline-block; vertical-align:middle; width:38px; height:38px; margin:0 1%; border-radius:50%; background:linear-gradient(135deg,#6366f1,#2563eb); color:#fff; font-weight:bold; font-size:22px; line-height:38px; text-align:center; box-shadow:0 2px 6px rgba(37,99,235,0.5);">+</div>
+<div style="display:inline-block; vertical-align:middle; width:25%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#dbeafe,#bfdbfe); border:2px solid #60a5fa; border-radius:14px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(37,99,235,0.25);"><b style="color:#1d4ed8;">current flows</b></div>
+<div style="display:inline-block; vertical-align:middle; width:7%; height:40px; margin:0 1%; background:linear-gradient(90deg,#16a34a,#0d9488); clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:25%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#dcfce7,#bbf7d0); border:2px solid #4ade80; border-radius:14px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(22,163,74,0.25);"><b style="color:#15803d;">Thomson heat</b><br>released or absorbed</div>
+</div>
+
+<div style="border:3px dashed #94a3b8; background:#f8fafc; color:#475569; border-radius:12px; padding:18px; margin:1.2em 0; text-align:center;">📷 <b>PICTURE 22</b>: the picture of slide 27 ("The Thomson Effect:")</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:250px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#16a34a,#0d9488); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">Depends on two things</div>
+<div style="padding:12px 16px;">Both on the <b>temperature gradient</b> and on the <b>charge current</b> through the material.</div>
+</div>
+<div style="flex:1; min-width:250px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#ea580c,#f59e0b); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">Only one material</div>
+<div style="padding:12px 16px;">It does <b>not</b> need two materials. It can also occur in a <b>homogeneous slab of one substance</b>.</div>
+</div>
+</div>
+
+<div style="border-left:8px solid #0284c7; background:linear-gradient(90deg,#e0f2fe,#f0f9ff); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+<div style="font-weight:bold; color:#0369a1;">💡 Why does it happen?</div>
+For some materials the Seebeck coefficient is <b>not constant with temperature</b>, so a temperature gradient also gives a <b>gradient of the Seebeck coefficient</b>. A current through this gradient causes a continuous version of the Peltier effect: the Thomson effect. It was predicted and later observed in <b>1851</b> by Lord Kelvin (William Thomson).
+</div>
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.4em 0; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="font-weight:bold; font-size:1.1em; color:#6d28d9; text-align:center;">Links the three effects together</div>
+<div style="text-align:center; font-size:1.5em; font-weight:bold; margin:8px 0 12px 0;"><span style="color:#7c3aed;">Π</span> = <i>S</i> · <i>T</i><sub>0</sub><span style="margin:0 1.4em;">and</span><span style="color:#16a34a;"><i>τ</i></span> = <i>T</i> · d<i>S</i>/d<i>T</i></div>
+<div style="text-align:center; font-size:0.95em;">
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#7c3aed;">Π</b> = Peltier coefficient (heat absorbed or evolved per unit charge)</span>
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>S</i></b> = Seebeck coefficient (voltage per unit temperature difference)</span>
+<span style="display:inline-block; background:#fff; border:2px solid #86efac; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#16a34a;"><i>τ</i></b> = Thomson coefficient</span>
+</div>
+</div>
+
+The Thomson heat appears **in addition to** which other heat?
+
+[[ the Peltier heat | (the Joule-Lenz heat) | the heat of the sun ]]
+[[?]] It is the heat that every current produces in a wire with resistance.
+*****************************************************************
+
+Thomson heat is released or absorbed **in addition to the Joule-Lenz heat**.
+
+*****************************************************************
+
+<div style="background:linear-gradient(90deg,#4f46e5,#2563eb); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(79,70,229,0.35);">3 · The three thermoelectric effects compared</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:230px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#ef4444,#f97316); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.15em;">Seebeck</div>
+<div style="padding:10px 16px;"><b style="color:#b91c1c;">In:</b> temperature gradient<br><b style="color:#b91c1c;">Out:</b> thermo-EMF (voltage) forms<br><b style="color:#b91c1c;">Needs:</b> two dissimilar conductors</div>
+</div>
+<div style="flex:1; min-width:230px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#2563eb,#0ea5e9); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.15em;">Peltier</div>
+<div style="padding:10px 16px;"><b style="color:#1d4ed8;">In:</b> current through a contact<br><b style="color:#1d4ed8;">Out:</b> heat is absorbed or released<br><b style="color:#1d4ed8;">Needs:</b> two dissimilar materials</div>
+</div>
+<div style="flex:1; min-width:230px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#16a34a,#0d9488); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.15em;">Thomson</div>
+<div style="padding:10px 16px;"><b style="color:#15803d;">In:</b> temperature gradient and current<br><b style="color:#15803d;">Out:</b> Thomson heat, in addition to Joule-Lenz heat<br><b style="color:#15803d;">Needs:</b> one homogeneous material is enough</div>
+</div>
+</div>
+
+Which effect also works in **one single homogeneous material**?
+
+[[ Seebeck | Peltier | (Thomson) ]]
+[[?]] Look at the "Needs" lines of the three cards.
+*****************************************************************
+
+The **Thomson effect** does not need a junction of two materials.
+
+*****************************************************************
+
+---
+
 
