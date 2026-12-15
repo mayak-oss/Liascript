@@ -178,14 +178,12 @@ In the unloaded crystal, the centers of the positive and the negative charges si
 
 ![quarz.bluered](../Images/quarz.bluered.png "<small><a href="https://doi.org/10.3390/s21041112?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle">illustrating the piezoelectric effect</a></small>")
 
-
 <div style="text-align:center;">
 <video src="../Images/effect.p.mov" autoplay muted loop playsinline style="width:400px; max-width:100%;"></video>
 </div>
 
 [The Piezoelectric Effect](https://www.youtube.com/watch?v=y2pAFuSciB4)
  
-
 
 <div style="font-weight:bold; font-size:1.2em; color:#1d4ed8; margin-top:1.5em;">The effect works in both directions</div>
 
@@ -259,6 +257,7 @@ In the picture above, (b) shows the structure below the critical temperature T<s
 - [( )] Very high electrical conductivity
 - [( )] A large number of free charge carriers
 
+---
 
 ## <span style="color: blue">Direct and Reverse Effect</span>
 
@@ -448,7 +447,7 @@ Everything on the left side <b>measures</b> something: a force goes in, an elect
 - [(X)] Sound emitter for ultrasonic waves
 - [( )] Strain sensor
 
-
+---
 
 ## <span style="color: blue">Pyroelectric Phenomenon</span>
 
@@ -641,15 +640,15 @@ Power generation · Hydrogen production · Pyroelectric imaging · Sensing · St
 The picture below shows zinc oxide (ZnO) between a silver (Ag) and an ITO electrode, with the temperature changing (dT/dt ≠ 0). ITO is transparent tin-doped indium oxide.
 </div>
 
-
 ![ZnO nanorod generator](../Images/zno.gif "Applications, [pyroelectric effect](https://phys.org/news/2012-06-ancient-effect-harnessed-electricity.html)")
+
 
 <div style="border-left:6px solid #ea580c; background:#ffedd5; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
 <div style="font-weight:bold; font-size:1.2em; color:#c2410c;">Infrared detector</div>
 A pyroelectric detector contains a <b>cap with an infrared broadband filter</b>, the <b>pyroelectric element</b> and a <b>compensation element</b>. It is used as a <b>human (motion / presence) detector</b>.
 </div>
 
-<div style="text-align:center; margin:1em 0;"><img src="../Images/detect.pyro.png" alt="a Pyroelectric Detector" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="[https://YOUR-LINK-HERE](https://www.infratec.eu/sensor-division/service-support/glossary/pyroelectric-detector/)" target="_blank"><i>a Pyroelectric Detector</i></a></div></div>
+<div style="text-align:center; margin:1em 0;"><img src="../Images/detect.pyro.png" alt="a Pyroelectric Detector" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://www.infratec.eu/sensor-division/service-support/glossary/pyroelectric-detector/" target="_blank"><i>a Pyroelectric Detector</i></a></div></div>
 
 **Quick check 1:** Quartz generates a voltage when its temperature changes, although it has no primary pyroelectric response. Which effect is this?
 
@@ -700,7 +699,7 @@ Mechanical strain changes <b>only the electrical resistance</b>, not the electri
 <b>Strain gauge</b> (tense resistor): a resistor whose resistance changes depending on its deformation.
 </div>
 
-<div style="text-align:center; margin:1em 0;"><img src="../Images/strain.png" alt="Strain" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="(https://emad-sedky.blogspot.com/2011/09/piezoresistive-strain-gauge-sensors.html)" target="_blank"><i>Strain gauge (metal)</i></a></div></div>
+<div style="text-align:center; margin:1em 0;"><img src="../Images/strain.png" alt="Strain" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://emad-sedky.blogspot.com/2011/09/piezoresistive-strain-gauge-sensors.html" target="_blank"><i>Strain gauge (metal)</i></a></div></div>
 
 
 **Check yourself:** A resistor whose resistance changes depending on its deformation is called a strain ... (one word)
@@ -774,6 +773,7 @@ Stretching makes <i>L</i> larger and <i>A</i> smaller, so <i>R</i> goes up. Comp
 
 When the conductive elements are stretched, their length [[ (increases) | decreases ]] and their cross section [[ increases | (decreases) ]]. As a result, the resistance [[ (increases) | decreases ]]. When the gauge is compressed, the resistance [[ increases | (decreases) ]].
 
+---
 
 ## <span style="color: blue">Piezoresistive Example: Gold Wire</span>
 
@@ -940,6 +940,120 @@ It is caused by <b style="color:#2563eb;">changes in geometry</b>: the length <i
 **Now you try:** Complete the sentences.
 
 In metals, the resistance changes because of changes in [[ (geometry) | the specific resistance ]]. In semiconductors, it changes additionally because of changes in [[ the geometry | (the specific resistance) ]].
+
+---
+
+## <span style="color: blue">Thermoelectric Phenomenon</span>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+The term "thermoelectric effect" includes **three separately identified effects**. Here is the big picture first, then you explore each one.
+
+<div style="text-align:center;">
+
+![Thermoelectric Phenomenon](../Images/Thermo.gif "[Thermoelectric Phenomenon](https://en.wikipedia.org/wiki/Strain_gauge#/media/File:Strain_gauge.svg)")
+
+</div>
+
+
+<div style="text-align:center; margin:1.5em 0 0 0;">
+<div style="display:inline-block; border:4px solid #4f46e5; background:#e0e7ff; color:#1f2937; border-radius:40px; padding:12px 34px; font-size:1.5em; font-weight:bold;">Thermoelectric Phenomenon</div>
+<div style="width:44px; height:50px; margin:6px auto 0 auto; background:#4f46e5; clip-path:polygon(28% 0,72% 0,72% 55%,100% 55%,50% 100%,0 55%,28% 55%);"></div>
+<div style="font-size:1.1em; font-weight:bold; color:#4338ca; margin:4px 0 10px 0;">three effects</div>
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:0 0 1em 0;">
+<div style="flex:1; min-width:220px; border-top:6px solid #dc2626; background:#fee2e2; color:#1f2937; border-radius:10px; padding:10px 16px; text-align:center;">
+<div style="font-weight:bold; font-size:1.3em; color:#b91c1c;">Seebeck effect</div>
+<div style="margin-top:8px;"><span style="border:2px solid #dc2626; background:#fff; border-radius:6px; padding:2px 8px;">temperature gradient</span></div>
+<div style="font-size:1.6em; line-height:1.2; color:#b91c1c;">↓</div>
+<div><span style="border:2px solid #2563eb; background:#fff; border-radius:6px; padding:2px 8px;">thermo EMF formation</span></div>
+</div>
+<div style="flex:1; min-width:220px; border-top:6px solid #2563eb; background:#dbeafe; color:#1f2937; border-radius:10px; padding:10px 16px; text-align:center;">
+<div style="font-weight:bold; font-size:1.3em; color:#1d4ed8;">Peltier effect</div>
+<div style="margin-top:8px;"><span style="border:2px solid #2563eb; background:#fff; border-radius:6px; padding:2px 8px;">current passes through the solids</span></div>
+<div style="font-size:1.6em; line-height:1.2; color:#1d4ed8;">↓</div>
+<div><span style="border:2px solid #dc2626; background:#fff; border-radius:6px; padding:2px 8px;">heat is absorbed or released</span></div>
+</div>
+<div style="flex:1; min-width:220px; border-top:6px solid #16a34a; background:#dcfce7; color:#1f2937; border-radius:10px; padding:10px 16px; text-align:center;">
+<div style="font-weight:bold; font-size:1.3em; color:#15803d;">Thomson effect</div>
+<div style="margin-top:8px;"><span style="border:2px solid #dc2626; background:#fff; border-radius:6px; padding:2px 8px;">temperature gradient</span> + <span style="border:2px solid #2563eb; background:#fff; border-radius:6px; padding:2px 8px;">current flows</span></div>
+<div style="font-size:1.6em; line-height:1.2; color:#15803d;">↓</div>
+<div><span style="border:2px solid #16a34a; background:#fff; border-radius:6px; padding:2px 8px;">Thomson heat is released or absorbed</span></div>
+</div>
+</div>
+
+<div style="border-left:6px solid #4f46e5; background:#e0e7ff; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0; text-align:center;">
+<div style="font-size:1.2em; font-weight:bold; color:#4338ca;">Seebeck ⇄ Peltier</div>
+Seebeck and Peltier are opposites: <b style="color:#dc2626;">temperature difference → voltage</b> and <b style="color:#2563eb;">voltage / current → heat transfer</b>.
+</div>
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">Explore the three effects</div>
+<div>Answer each question. Use the <b>hint</b> button if you want a short explanation first.</div>
+</div>
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/Thermo.effects.png" alt="The three effects" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><i>The three effects</i></div></div>
+
+
+
+<div style="border-left:6px solid #dc2626; background:#fef2f2; color:#1f2937; border-radius:8px; padding:8px 16px; margin:1.2em 0 0 0;">
+<div style="font-weight:bold; font-size:1.2em; color:#b91c1c;">1 · Seebeck effect</div>
+</div>
+
+A temperature gradient along a material (for example T<sub>1</sub> at one end and T<sub>2</sub> at the other) produces:
+
+[[ heat | (a thermo EMF) | a magnetic field ]]
+[[?]] Hot end and cold end: the charge carriers move differently, so the two ends get different charges.
+*****************************************************************
+
+The **Seebeck effect** turns a **temperature gradient into a voltage** (thermo EMF). This is the principle behind the thermocouple, which we meet on the next pages.
+
+*****************************************************************
+
+<div style="border-left:6px solid #2563eb; background:#eff6ff; color:#1f2937; border-radius:8px; padding:8px 16px; margin:1.6em 0 0 0;">
+<div style="font-weight:bold; font-size:1.2em; color:#1d4ed8;">2 · Peltier effect</div>
+</div>
+
+An electric current passes through the contact of two different solids. What happens at the contact?
+
+[[ a voltage appears | (heat is absorbed or released) | nothing changes ]]
+[[?]] The Peltier effect is the opposite of the Seebeck effect.
+*****************************************************************
+
+In the **Peltier effect**, **current becomes heat transfer**: depending on the direction of the current, the contact either absorbs or releases heat.
+
+*****************************************************************
+
+<div style="border-left:6px solid #16a34a; background:#f0fdf4; color:#1f2937; border-radius:8px; padding:8px 16px; margin:1.6em 0 0 0;">
+<div style="font-weight:bold; font-size:1.2em; color:#15803d;">3 · Thomson effect</div>
+</div>
+
+Which two things are needed for the Thomson effect?
+
+[[ two different metals | (a temperature gradient and a current) | a magnet and a current ]]
+[[?]] It does not need two materials: one homogeneous material is enough.
+*****************************************************************
+
+The **Thomson effect** needs a **temperature gradient** and a **current flow** in the same material. In addition to the Joule-Lenz heat, **Thomson heat** is released or absorbed.
+
+*****************************************************************
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">Check yourself</div>
+</div>
+
+Which two effects are opposites of each other?
+
+[[ Peltier and Thomson | (Seebeck and Peltier) | Seebeck and Thomson ]]
+[[?]] One turns a temperature difference into a voltage, the other turns current into heat transfer.
+*****************************************************************
+
+**Seebeck and Peltier** are opposites. Next we look at the Seebeck effect in detail.
+
+*****************************************************************
 
 ---
 
@@ -1225,7 +1339,8 @@ Switch to the chart to compare the voltage at the top of each range. Note: each 
 When <b>current passes through the contact</b> of two dissimilar semiconductors, or of a semiconductor and a metal, <b>heat is absorbed or released</b> in it, depending on the direction of the current.
 </div>
 
-<div style="border:3px dashed #94a3b8; background:#f8fafc; color:#475569; border-radius:12px; padding:18px; margin:1.2em 0; text-align:center;">📷 <b>PICTURE 21 </b>:  energy diagram "Semiconductor | Metal" + the Peltier graphic / module photo.</div>
+<div style="text-align:center; margin:1em 0;"><img src="../Images/pelti.semi.jpg" alt=" n-semiconductor-metal contact" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://physics.aps.org/articles/v13/137" target="_blank"><i> n-semiconductor-metal contact</i></a></div></div>
+
 
 <div style="font-weight:bold; font-size:1.2em; color:#4338ca; margin:1.6em 0 0.4em 0;">What happens at an n-semiconductor / metal contact?</div>
 
@@ -1327,7 +1442,11 @@ Take a <b>homogeneous, non-uniformly heated</b> semiconductor or conductor with 
 <div style="display:inline-block; vertical-align:middle; width:25%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#dcfce7,#bbf7d0); border:2px solid #4ade80; border-radius:14px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(22,163,74,0.25);"><b style="color:#15803d;">Thomson heat</b><br>released or absorbed</div>
 </div>
 
-<div style="border:3px dashed #94a3b8; background:#f8fafc; color:#475569; border-radius:12px; padding:18px; margin:1.2em 0; text-align:center;">📷 <b>PICTURE 22</b>: the picture of slide 27 ("The Thomson Effect:")</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/tom.jpg" alt="Thomson effectt" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://physics.aps.org/articles/v13/137" target="_blank"><i> Thomson effect</i></a></div></div>
+
+
 
 <div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
 <div style="flex:1; min-width:250px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
@@ -1393,5 +1512,3 @@ The **Thomson effect** does not need a junction of two materials.
 *****************************************************************
 
 ---
-
-
