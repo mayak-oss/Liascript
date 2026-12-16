@@ -1733,3 +1733,366 @@ In semiconductors it is mainly the **concentration of free charge carriers**. In
 
 ---
 
+## <span style="color: blue">Eigenfrequency and QCM</span>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+<div style="background:linear-gradient(120deg,#4f46e5,#7c3aed 55%,#db2777); color:#fff; border-radius:16px; padding:16px 22px; margin:1em 0; box-shadow:0 4px 12px rgba(124,58,237,0.35);">
+<div style="font-size:1.15em;"><b>Eigenfrequency = natural frequency</b>: the frequency at which a system tends to oscillate <b>without any driving or damping force</b>.</div>
+</div>
+
+<div style="background:linear-gradient(90deg,#4f46e5,#7c3aed); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(79,70,229,0.35);">1 · Natural frequency and resonance</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/pendul.jpeg" alt="Three mechanical oscillators: vertical spring-mass motion, pendulum swing, and vibrating tuning fork" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://studwood.net/1942785/matematika_himiya_fizika/kolebatelnoe_dvizhenie_harakteristiki_vidy_kolebaniy" target="_blank"><i> Three mechanical oscillators: vertical spring-mass motion, pendulum swing, and vibrating tuning fork</i></a></div></div>
+
+
+<div style="border-left:8px solid #4f46e5; background:linear-gradient(90deg,#e0e7ff,#eef2ff); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+<b>Forced vibrations</b> of a physical system have <b>resonance</b> at frequencies that <b>coincide with the frequencies of the normal vibrations</b> of this system.
+</div>
+
+<div style="text-align:center; white-space:nowrap; font-size:0; margin:1.4em 0;">
+<div style="display:inline-block; vertical-align:middle; width:26%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#fee2e2,#fecaca); border:2px solid #f87171; border-radius:14px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(239,68,68,0.25);"><b style="color:#b91c1c;">Forced vibration</b><br>frequency of the driving force</div>
+<div style="display:inline-block; vertical-align:middle; width:38px; height:38px; margin:0 1%; border-radius:50%; background:linear-gradient(135deg,#6366f1,#2563eb); color:#fff; font-weight:bold; font-size:22px; line-height:38px; text-align:center; box-shadow:0 2px 6px rgba(37,99,235,0.5);">=</div>
+<div style="display:inline-block; vertical-align:middle; width:26%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#dbeafe,#bfdbfe); border:2px solid #60a5fa; border-radius:14px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(37,99,235,0.25);"><b style="color:#1d4ed8;">Natural frequency</b><br>(eigenfrequency) of the system</div>
+<div style="display:inline-block; vertical-align:middle; width:7%; height:40px; margin:0 1%; background:linear-gradient(90deg,#7c3aed,#db2777); clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:21%; white-space:normal; font-size:clamp(12px,1.8vw,18px); background:linear-gradient(135deg,#fae8ff,#f5d0fe); border:2px solid #d946ef; border-radius:14px; padding:14px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(217,70,239,0.3);"><b style="color:#a21caf;">RESONANCE</b></div>
+</div>
+
+<div style="border-left:8px solid #0284c7; background:linear-gradient(90deg,#e0f2fe,#f0f9ff); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+<div style="font-weight:bold; color:#0369a1;">💡 From the notes: the simplest example</div>
+An idealized spring with no energy loss oscillates with <b>constant amplitude</b> and a <b>constant frequency</b>. Resonance occurs when a forced vibration matches the natural frequency of the system.
+</div>
+
+<div style="background:linear-gradient(90deg,#e11d48,#f97316); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(225,29,72,0.35);">2 · From eigenfrequency to a sensor: the QCM</div>
+
+<div style="text-align:center; color:#1f2937; margin:1.2em 0 0 0;">
+The <b>eigenfrequency of a resonant structure changes</b> when its <b>frequency-determining parameters</b> change:
+<div style="margin-top:10px;">
+<span style="display:inline-block; background:linear-gradient(135deg,#dbeafe,#bfdbfe); border:2px solid #60a5fa; border-radius:20px; padding:6px 18px; margin:4px; font-weight:bold; color:#1d4ed8;">mass</span>
+<span style="display:inline-block; background:linear-gradient(135deg,#dcfce7,#bbf7d0); border:2px solid #4ade80; border-radius:20px; padding:6px 18px; margin:4px; font-weight:bold; color:#15803d;">geometric values</span>
+<span style="display:inline-block; background:linear-gradient(135deg,#fef3c7,#fde68a); border:2px solid #fbbf24; border-radius:20px; padding:6px 18px; margin:4px; font-weight:bold; color:#b45309;">elasticity</span>
+</div>
+</div>
+
+<div style="width:40px; height:50px; margin:10px auto; background:linear-gradient(180deg,#3b82f6,#1d4ed8); clip-path:polygon(28% 0,72% 0,72% 55%,100% 55%,50% 100%,0 55%,28% 55%);"></div>
+
+<div style="max-width:520px; margin:0 auto 1em auto; text-align:center; background:linear-gradient(135deg,#e11d48,#f97316); color:#fff; border-radius:16px; padding:14px 18px; box-shadow:0 4px 12px rgba(225,29,72,0.4);">
+<div style="font-size:1.4em; font-weight:bold;">Quartz Crystal Microbalance (QCM)</div>
+<div style="margin-top:4px;">is essentially a <b>scale for very small masses</b></div>
+</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/qcm.jpeg" alt="Quartz Crystal Microbalance (QCM)" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://studwood.net/1942785/matematika_himiya_fizika/kolebatelnoe_dvizhenie_harakteristiki_vidy_kolebaniy" target="_blank"><i> Quartz Crystal Microbalance (QCM)</i></a></div></div>
+
+
+<div style="background:linear-gradient(90deg,#0d9488,#2563eb); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(13,148,136,0.35);">3 · The Sauerbrey equation</div>
+
+<div style="max-width:560px; margin:1em auto; text-align:center; color:#1f2937;">
+<div style="background:linear-gradient(135deg,#fee2e2,#fecaca); border:2px solid #f87171; border-radius:14px; padding:10px 16px; box-shadow:0 3px 8px rgba(239,68,68,0.25);">The <b style="color:#b91c1c;">QCM</b> is essentially a scale for very small masses</div>
+<div style="width:36px; height:40px; margin:6px auto; background:linear-gradient(180deg,#3b82f6,#1d4ed8); clip-path:polygon(28% 0,72% 0,72% 55%,100% 55%,50% 100%,0 55%,28% 55%);"></div>
+<div style="background:linear-gradient(135deg,#dbeafe,#bfdbfe); border:2px solid #60a5fa; border-radius:14px; padding:10px 16px; box-shadow:0 3px 8px rgba(37,99,235,0.25);">The <b style="color:#1d4ed8;">Sauerbrey equation</b> is used to calculate the <b>mass of thin layers</b></div>
+<div style="width:36px; height:40px; margin:6px auto; background:linear-gradient(180deg,#3b82f6,#1d4ed8); clip-path:polygon(28% 0,72% 0,72% 55%,100% 55%,50% 100%,0 55%,28% 55%);"></div>
+<div style="background:linear-gradient(135deg,#dcfce7,#bbf7d0); border:2px solid #4ade80; border-radius:14px; padding:10px 16px; box-shadow:0 3px 8px rgba(22,163,74,0.25);">The ability of <b style="color:#15803d;">QCM technology</b> to <b>measure mass changes</b> comes from the discovery of the <b>relation between the resonance frequency and the mass</b></div>
+</div>
+
+<div style="border-left:8px solid #ea580c; background:linear-gradient(90deg,#ffedd5,#fff7ed); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+🎓 The relation was formulated in an equation in <b>1959</b> by <b>Günter Sauerbrey</b>, at the time a Ph.D. student in Berlin. It is a <b>linear relationship</b> between the resonance frequency of an oscillating quartz crystal and mass changes.
+</div>
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.4em 0; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="text-align:center; font-size:2em; font-weight:bold; margin:6px 0 12px 0;"><span style="color:#2563eb;">Δ<i>m</i></span> = − <span style="color:#ea580c;"><i>C</i></span> · <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:3px solid #1f2937; padding:0 10px;"><span style="color:#dc2626;">Δ<i>f</i></span></span><span style="display:block; padding:0 10px;"><span style="color:#16a34a;"><i>n</i></span></span></span></div>
+<div style="text-align:center; font-size:0.95em;">
+<span style="display:inline-block; background:#fff; border:2px solid #93c5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#2563eb;">Δ<i>m</i></b> = mass of the added layer</span>
+<span style="display:inline-block; background:#fff; border:2px solid #fca5a5; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#dc2626;">Δ<i>f</i></b> = resonance frequency change caused by the layer</span>
+<span style="display:inline-block; background:#fff; border:2px solid #fdba74; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#ea580c;"><i>C</i></b> = mass sensitivity constant (a property of quartz)</span>
+<span style="display:inline-block; background:#fff; border:2px solid #86efac; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#16a34a;"><i>n</i></b> = number of the harmonic</span>
+</div>
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:260px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#ea580c,#f59e0b); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">The constant C</div>
+<div style="padding:12px 16px;">For a <b>5 MHz crystal</b>, C equals <b style="font-size:1.2em; color:#c2410c;">17.7 ng / (cm² · Hz)</b>.</div>
+</div>
+<div style="flex:1; min-width:260px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#16a34a,#0d9488); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">The harmonic n</div>
+<div style="padding:12px 16px; text-align:center;">It can be an <b>odd number</b>:<br>
+<span style="display:inline-block; width:30px; height:30px; line-height:30px; border-radius:50%; background:#16a34a; color:#fff; font-weight:bold; margin:3px;">1</span><span style="display:inline-block; width:30px; height:30px; line-height:30px; border-radius:50%; background:#16a34a; color:#fff; font-weight:bold; margin:3px;">3</span><span style="display:inline-block; width:30px; height:30px; line-height:30px; border-radius:50%; background:#16a34a; color:#fff; font-weight:bold; margin:3px;">5</span><span style="display:inline-block; width:30px; height:30px; line-height:30px; border-radius:50%; background:#16a34a; color:#fff; font-weight:bold; margin:3px;">7</span><b> … </b><span style="display:inline-block; width:30px; height:30px; line-height:30px; border-radius:50%; background:#16a34a; color:#fff; font-weight:bold; margin:3px;">13</span></div>
+</div>
+</div>
+
+<div style="font-weight:bold; font-size:1.2em; color:#0f766e; margin:1.6em 0 0.4em 0;">How to use it in practice</div>
+
+<div style="white-space:nowrap; font-size:0; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#0d9488; color:#fff; font-weight:bold; font-size:16px; text-align:center; line-height:36px;">1</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:16px; line-height:1.4;">A <b>thin layer is added</b> to the surface of the QCM crystal.</div></div>
+
+<div style="white-space:nowrap; font-size:0; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#0d9488; color:#fff; font-weight:bold; font-size:16px; text-align:center; line-height:36px;">2</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:16px; line-height:1.4;">The <b>resonance frequency changes</b> by Δ<i>f</i>.</div></div>
+
+<div style="white-space:nowrap; font-size:0; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#0d9488; color:#fff; font-weight:bold; font-size:16px; text-align:center; line-height:36px;">3</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:16px; line-height:1.4;">You <b>insert Δ<i>f</i> into the equation</b> and get the <b>mass Δ<i>m</i></b> of the added layer.</div></div>
+
+<div style="border-left:8px solid #7c3aed; background:linear-gradient(90deg,#ede9fe,#f5f3ff); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+<div style="font-weight:bold; color:#6d28d9;">🧮 Example </div>
+A 5 MHz crystal, first harmonic (<i>n</i> = 1). The layer lowers the frequency by <b>Δ<i>f</i> = −10 Hz</b>.<br>
+Δ<i>m</i> = −17.7 · (−10) / 1 = <b style="font-size:1.2em; color:#6d28d9;">177 ng/cm²</b>
+</div>
+
+<div style="text-align:center; color:#1f2937; margin:1.2em 0;">
+<div style="font-weight:bold; margin-bottom:6px;">Typical thin layers on a QCM crystal (from the picture on the slide):</div>
+<span style="display:inline-block; background:#dbeafe; border:2px solid #60a5fa; border-radius:20px; padding:4px 14px; margin:4px;">Proteins</span>
+<span style="display:inline-block; background:#fee2e2; border:2px solid #f87171; border-radius:20px; padding:4px 14px; margin:4px;">MOFs</span>
+<span style="display:inline-block; background:#fef3c7; border:2px solid #fbbf24; border-radius:20px; padding:4px 14px; margin:4px;">Lipids</span>
+<span style="display:inline-block; background:#dcfce7; border:2px solid #4ade80; border-radius:20px; padding:4px 14px; margin:4px;">Biomaterials</span>
+<span style="display:inline-block; background:#ede9fe; border:2px solid #a78bfa; border-radius:20px; padding:4px 14px; margin:4px;">Polymers</span>
+<span style="display:inline-block; background:#ffedd5; border:2px solid #fb923c; border-radius:20px; padding:4px 14px; margin:4px;">Cells</span>
+<span style="display:inline-block; background:#cffafe; border:2px solid #22d3ee; border-radius:20px; padding:4px 14px; margin:4px;">Biosensors</span>
+</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/qcm2.jpeg" alt="Main applications of QCM" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://www.scribd.com/document/559504503/Type-of-Sensors" target="_blank"><i> Main applications of QCM</i></a></div></div>
+
+
+
+<div style="background:linear-gradient(90deg,#ea580c,#f59e0b); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(234,88,12,0.35);">4 · When should the Sauerbrey equation be used?</div>
+
+<div style="border-left:8px solid #2563eb; background:linear-gradient(90deg,#dbeafe,#f0f9ff); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+The linear frequency-mass relation is based on the behavior of a <b>pure quartz crystal</b>: a crystal of thickness <i>h</i> (and mass <i>m</i>) has a certain resonance frequency <i>f</i>. A layer of another material added to the surface can be approximated by a <b>thicker crystal</b>.
+</div>
+
+<div style="text-align:center; white-space:nowrap; font-size:0; margin:1.4em 0 0.4em 0;">
+<div style="display:inline-block; vertical-align:bottom; width:44%; margin:0 2%; white-space:normal; font-size:15px; color:#1f2937;">
+<div style="font-weight:bold; color:#1d4ed8; margin-bottom:6px;">Quartz crystal without a film</div>
+<div style="height:10px; background:#f59e0b; border-radius:3px;"></div>
+<div style="height:46px; line-height:46px; background:linear-gradient(180deg,#e2e8f0,#94a3b8); font-weight:bold;">quartz -> <i>h</i></div>
+<div style="height:10px; background:#f59e0b; border-radius:3px;"></div>
+<div style="margin-top:6px;">thickness <b><i>h</i></b>, mass <b><i>m</i></b></div>
+</div>
+<div style="display:inline-block; vertical-align:bottom; width:44%; margin:0 2%; white-space:normal; font-size:15px; color:#1f2937;">
+<div style="font-weight:bold; color:#0d9488; margin-bottom:6px;">With an added film</div>
+<div style="height:26px; line-height:26px; background:linear-gradient(180deg,#7dd3fc,#38bdf8); border-radius:4px 4px 0 0; font-weight:bold;">added film · Δ<i>h</i></div>
+<div style="height:10px; background:#f59e0b; border-radius:3px;"></div>
+<div style="height:46px; line-height:46px; background:linear-gradient(180deg,#e2e8f0,#94a3b8); font-weight:bold;">quartz -> <i>h</i></div>
+<div style="height:10px; background:#f59e0b; border-radius:3px;"></div>
+<div style="margin-top:6px;">thickness <b><i>h</i> + Δ<i>h</i></b>, mass <b><i>m</i> + Δ<i>m</i></b></div>
+</div>
+</div>
+
+<div style="text-align:center; font-size:0.9em; color:#475569; margin-bottom:1.2em;"><i>Left: a quartz crystal of thickness h and mass m, excited to resonance by an alternating voltage. Right: the oscillating crystal with added mass.</i></div>
+
+<div style="border-left:8px solid #ea580c; background:linear-gradient(90deg,#ffedd5,#fff7ed); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+The model assumes that the added layer is <b>part of the oscillating crystal itself</b>, so the crystal now has the thickness <b><i>h</i> + Δ<i>h</i></b>.
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:260px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#16a34a,#0d9488); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">✅ The equation is valid if the layer is …</div>
+<div style="padding:12px 16px;">✔ <b>thin</b><br>✔ <b>rigid</b><br>✔ <b>firmly attached</b> to the crystal surface</div>
+</div>
+<div style="flex:1; min-width:260px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#dc2626,#f97316); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">❌ It is not valid if the layer is …</div>
+<div style="padding:12px 16px;">✘ <b>soft</b><br>✘ <b>thick</b><br>✘ <b>not coupled</b> to the surface<br><div style="margin-top:6px; color:#b91c1c;">The model fails: the mass calculated with the Sauerbrey equation will be <b>underestimated</b>.</div></div>
+</div>
+</div>
+
+
+<div style="background:linear-gradient(90deg,#0f766e,#2563eb); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(13,148,136,0.35);">📝 Check yourself : the Sauerbrey equation</div>
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.2em 0; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="font-weight:bold; color:#6d28d9; text-align:center;">Formula sheet</div>
+<div style="text-align:center; font-size:1.7em; font-weight:bold; margin:6px 0 10px 0;">Δ<i>m</i> = − <i>C</i> · <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:2px solid #1f2937; padding:0 8px;">Δ<i>f</i></span><span style="display:block; padding:0 8px;"><i>n</i></span></span></div>
+<div style="text-align:center; font-size:0.95em;">
+<span style="display:inline-block; background:#fff; border:2px solid #fdba74; border-radius:20px; padding:3px 12px; margin:4px;">5 MHz crystal: <b><i>C</i> = 17.7 ng / (cm² · Hz)</b></span>
+<span style="display:inline-block; background:#fff; border:2px solid #86efac; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>n</i></b> = 1, 3, 5, 7, … (odd)</span>
+</div>
+</div>
+
+Answer with **numbers only** (use a dot for decimals, no units).
+
+<div style="border-left:8px solid #2563eb; background:linear-gradient(90deg,#dbeafe,#f0f9ff); color:#1f2937; border-radius:12px; padding:8px 16px; margin:1.4em 0 0 0;"><b style="color:#1d4ed8;">Task 1</b> · 2 points</div>
+
+A 5 MHz QCM crystal vibrates in its first harmonic (*n* = 1). After a thin layer is added, the resonance frequency changes by **Δ*f* = −20 Hz**. Calculate the mass of the layer **Δ*m* in ng/cm²**.
+
+[[354]]
+[[?]] Insert the values: Δm = −17.7 · (−20) / 1.
+*****************************************************************
+
+Δ*m* = −*C* · Δ*f* / *n* = −17.7 · (−20) / 1 = **354 ng/cm²**
+
+*****************************************************************
+
+<div style="border-left:8px solid #2563eb; background:linear-gradient(90deg,#dbeafe,#f0f9ff); color:#1f2937; border-radius:12px; padding:8px 16px; margin:1.4em 0 0 0;"><b style="color:#1d4ed8;">Task 2</b> · 2 points</div>
+
+The same crystal (*n* = 1) carries a layer of **88.5 ng/cm²**. By how many **Hz** does the resonance frequency drop?
+
+[[5]]
+[[?]] Rearrange the formula: Δf = −Δm · n / C.
+*****************************************************************
+
+Δ*f* = −Δ*m* · *n* / *C* = −88.5 · 1 / 17.7 = **−5 Hz**, so the frequency drops by 5 Hz.
+
+*****************************************************************
+
+<div style="border-left:8px solid #2563eb; background:linear-gradient(90deg,#dbeafe,#f0f9ff); color:#1f2937; border-radius:12px; padding:8px 16px; margin:1.4em 0 0 0;"><b style="color:#1d4ed8;">Task 3</b> · 3 points</div>
+
+The crystal now vibrates in its **third harmonic (*n* = 3)**. The frequency change is **Δ*f* = −90 Hz**. Calculate the mass **Δ*m* in ng/cm²**.
+
+[[531]]
+[[?]] Watch the harmonic: n = 3 is in the denominator.
+*****************************************************************
+
+Δ*m* = −17.7 · (−90) / 3 = 17.7 · 30 = **531 ng/cm²**
+
+*****************************************************************
+
+<div style="border-left:8px solid #2563eb; background:linear-gradient(90deg,#dbeafe,#f0f9ff); color:#1f2937; border-radius:12px; padding:8px 16px; margin:1.4em 0 0 0;"><b style="color:#1d4ed8;">Task 4</b> · 1 point</div>
+
+A **soft, thick** polymer layer is measured, and the Sauerbrey equation is applied anyway. The calculated mass will be:
+
+[[ overestimated | (underestimated) | exactly right ]]
+[[?]] Think about the conditions: thin, rigid, firmly attached.
+*****************************************************************
+
+The equation is only valid for **thin, rigid and firmly attached** layers. For a soft or thick layer the model fails, and the mass is **underestimated**.
+
+*****************************************************************
+---
+
+## <span style="color: blue">Thermoelectrics in Practice</span>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+<div style="background:linear-gradient(120deg,#ea580c,#dc2626 50%,#16a34a); color:#fff; border-radius:16px; padding:16px 22px; margin:1em 0; box-shadow:0 4px 12px rgba(220,38,38,0.35);">
+<div style="font-size:1.15em;"><b>What was the point of all this?</b> Temperature differences are everywhere. The thermoelectric effects turn them into <b>signals</b> and <b>usable energy</b>.</div>
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.4em 0;">
+
+<div style="flex:1; min-width:280px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937; border:2px solid #fdba74;">
+<div style="background:linear-gradient(90deg,#ea580c,#f97316); color:#fff; padding:10px 16px; font-weight:bold; font-size:1.2em; text-align:center;">1 · Thermal sources</div>
+<div style="padding:12px 14px;">
+<div style="background:#fff7ed; border:2px solid #fed7aa; border-radius:12px; padding:8px 12px; margin-bottom:10px;"><div style="font-weight:bold; color:#c2410c;">🏭 Industrial waste heat</div><div style="font-size:0.92em;">• Process heat<br>• Flue gas<br>• Exhaust heat</div></div>
+<div style="background:#fff7ed; border:2px solid #fed7aa; border-radius:12px; padding:8px 12px; margin-bottom:10px;"><div style="font-weight:bold; color:#c2410c;">🏢 Buildings and HVAC</div><div style="font-size:0.92em;">• Solar heating<br>• HVAC waste heat<br>• Indoor-outdoor temperature difference</div></div>
+<div style="background:#fff7ed; border:2px solid #fed7aa; border-radius:12px; padding:8px 12px;"><div style="font-weight:bold; color:#c2410c;">🛣️ Infrastructure and pavements</div><div style="font-size:0.92em;">• Solar heating<br>• Subsurface heat<br>• Thermal gradients in pavements</div></div>
+</div>
+</div>
+
+<div style="flex:1; min-width:280px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937; border:2px solid #fca5a5;">
+<div style="background:linear-gradient(90deg,#b91c1c,#dc2626); color:#fff; padding:10px 16px; font-weight:bold; font-size:1.2em; text-align:center;">2 · Thermoelectric conversion<div style="font-size:0.75em; font-weight:normal;">Sense · Generate · Manage</div></div>
+<div style="padding:12px 14px; text-align:center;">
+<div style="font-weight:bold; color:#b91c1c;">Heat in (hot side)</div>
+<div style="width:30px; height:30px; margin:2px auto; background:#dc2626; clip-path:polygon(28% 0,72% 0,72% 55%,100% 55%,50% 100%,0 55%,28% 55%);"></div>
+<div style="max-width:250px; margin:0 auto;">
+<div style="height:24px; line-height:24px; font-size:13px; font-weight:bold; background:linear-gradient(180deg,#fecaca,#f87171); border-radius:6px 6px 0 0;">hot plate</div>
+<div style="white-space:nowrap; font-size:0;">
+<div style="display:inline-block; width:22%; margin:0 1.5%; height:60px; line-height:60px; font-size:20px; font-weight:bold; background:#fecaca; border:2px solid #ef4444; color:#991b1b;">p</div><div style="display:inline-block; width:22%; margin:0 1.5%; height:60px; line-height:60px; font-size:20px; font-weight:bold; background:#bfdbfe; border:2px solid #3b82f6; color:#1e3a8a;">n</div><div style="display:inline-block; width:22%; margin:0 1.5%; height:60px; line-height:60px; font-size:20px; font-weight:bold; background:#fecaca; border:2px solid #ef4444; color:#991b1b;">p</div><div style="display:inline-block; width:22%; margin:0 1.5%; height:60px; line-height:60px; font-size:20px; font-weight:bold; background:#bfdbfe; border:2px solid #3b82f6; color:#1e3a8a;">n</div>
+</div>
+<div style="height:24px; line-height:24px; font-size:13px; font-weight:bold; background:linear-gradient(180deg,#93c5fd,#3b82f6); color:#fff; border-radius:0 0 6px 6px;">cold plate</div>
+</div>
+<div style="width:30px; height:30px; margin:2px auto; background:#2563eb; clip-path:polygon(28% 0,72% 0,72% 55%,100% 55%,50% 100%,0 55%,28% 55%);"></div>
+<div style="font-weight:bold; color:#1d4ed8;">Heat out (cold side)</div>
+<div style="display:inline-block; margin:10px 0 6px 0; background:linear-gradient(135deg,#fef3c7,#fde68a); border:2px solid #fbbf24; border-radius:20px; padding:4px 16px; font-weight:bold; color:#b45309;">⚡ Electricity out</div>
+<div style="font-size:0.85em; text-align:left; margin-top:6px;">The hot-cold difference drives charge carriers from hot to cold (<b>Seebeck effect</b>). Many p and n legs in series add up their small voltages, like in a thermopile.</div>
+<div style="margin-top:10px;">
+<span style="display:inline-block; background:#fff; border:2px solid #fca5a5; border-radius:20px; padding:3px 12px; margin:3px;">Thermocouples</span>
+<span style="display:inline-block; background:#fff; border:2px solid #fca5a5; border-radius:20px; padding:3px 12px; margin:3px;">TEG modules</span>
+<span style="display:inline-block; background:#fff; border:2px solid #fca5a5; border-radius:20px; padding:3px 12px; margin:3px;">Power management</span>
+</div>
+</div>
+</div>
+
+<div style="flex:1; min-width:280px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937; border:2px solid #86efac;">
+<div style="background:linear-gradient(90deg,#15803d,#16a34a); color:#fff; padding:10px 16px; font-weight:bold; font-size:1.2em; text-align:center;">3 · End uses</div>
+<div style="padding:12px 14px;">
+<div style="background:#f0fdf4; border:2px solid #bbf7d0; border-radius:12px; padding:8px 12px; margin-bottom:10px;"><div style="font-weight:bold; color:#15803d;">📡 Sensing and monitoring</div><div style="font-size:0.92em;">sensors, monitoring screens, smart buildings</div></div>
+<div style="background:#f0fdf4; border:2px solid #bbf7d0; border-radius:12px; padding:8px 12px; margin-bottom:10px;"><div style="font-weight:bold; color:#15803d;">📶 Wireless IoT devices</div><div style="font-size:0.92em;">small devices that send their data wirelessly</div></div>
+<div style="background:#f0fdf4; border:2px solid #bbf7d0; border-radius:12px; padding:8px 12px; margin-bottom:10px;"><div style="font-weight:bold; color:#15803d;">🔋 Energy storage</div><div style="font-size:0.92em;">batteries are charged with the harvested energy</div></div>
+<div style="background:#f0fdf4; border:2px solid #bbf7d0; border-radius:12px; padding:8px 12px;"><div style="font-weight:bold; color:#15803d;">🔌 Backup power</div><div style="font-size:0.92em;">a small power source when the main supply is missing</div></div>
+</div>
+</div>
+
+</div>
+
+<div style="text-align:center; white-space:nowrap; font-size:0; margin:1.6em 0;">
+<div style="display:inline-block; vertical-align:middle; width:26%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#ffedd5,#fed7aa); border:2px solid #fb923c; border-radius:16px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(234,88,12,0.25);"><div style="font-size:1.6em;">🌡️</div><b style="color:#c2410c;">Temperature gradients</b><br>(5 °C – 100 °C+)</div>
+<div style="display:inline-block; vertical-align:middle; width:9%; height:40px; margin:0 1%; background:linear-gradient(90deg,#fdba74,#dc2626); clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:20%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#dbeafe,#bfdbfe); border:2px solid #60a5fa; border-radius:16px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(37,99,235,0.25);"><div style="font-size:1.6em;">⚡</div><b style="color:#1d4ed8;">Electricity</b></div>
+<div style="display:inline-block; vertical-align:middle; width:9%; height:40px; margin:0 1%; background:linear-gradient(90deg,#93c5fd,#16a34a); clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:25%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#dcfce7,#bbf7d0); border:2px solid #4ade80; border-radius:16px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(22,163,74,0.25);"><div style="font-size:1.6em;">🔌</div><b style="color:#15803d;">Usable energy</b></div>
+</div>
+
+<div style="background:linear-gradient(90deg,#4f46e5,#2563eb); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(79,70,229,0.35);">What we learned in this lecture, in this picture</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:260px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#2563eb,#0ea5e9); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">Sense</div>
+<div style="padding:12px 16px;"><b>Thermocouple</b> (Seebeck effect): temperature → voltage<br><b>Thermoresistive sensors</b>: temperature → resistance<br><b>Pyroelectric detectors</b>: change of temperature → charge</div>
+</div>
+<div style="flex:1; min-width:260px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#dc2626,#f97316); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">Generate</div>
+<div style="padding:12px 16px;"><b>Seebeck effect</b>: a temperature difference gives a voltage. Many thermocouples in series (like a thermopile) make a <b>TEG module</b> that delivers usable electrical energy.</div>
+</div>
+<div style="flex:1; min-width:260px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#16a34a,#0d9488); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">The other way round</div>
+<div style="padding:12px 16px;"><b>Peltier effect</b>: a current moves heat. The contact absorbs or releases heat, depending on the current direction.</div>
+</div>
+</div>
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">Check yourself</div>
+</div>
+
+Which effect lets a thermoelectric generator (TEG) turn a temperature difference into electricity?
+
+[[ (the Seebeck effect) | the Peltier effect | the piezoelectric effect ]]
+*****************************************************************
+
+The **Seebeck effect**: a temperature difference between two junctions of different conductors produces a thermo-EMF. The Peltier effect works the other way round (current moves heat).
+
+*****************************************************************
+
+---
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">Terms</div>
+</div>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:14px; margin:1.4em 0;">
+
+<div style="flex:1 1 300px; white-space:nowrap; font-size:0; border-radius:14px; padding:14px 16px; background:linear-gradient(90deg,#4f46e5,#6366f1); color:#fff; box-shadow:0 3px 8px rgba(0,0,0,0.2);"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#fff; color:#4f46e5; font-weight:bold; font-size:17px; text-align:center; line-height:36px;">1</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:17px; font-weight:bold;">Direct Piezoelectric effect</div></div>
+
+<div style="flex:1 1 300px; white-space:nowrap; font-size:0; border-radius:14px; padding:14px 16px; background:linear-gradient(90deg,#4f46e5,#6366f1); color:#fff; box-shadow:0 3px 8px rgba(0,0,0,0.2);"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#fff; color:#4f46e5; font-weight:bold; font-size:17px; text-align:center; line-height:36px;">2</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:17px; font-weight:bold;">Reverse Piezoelectric effect</div></div>
+
+<div style="flex:1 1 300px; white-space:nowrap; font-size:0; border-radius:14px; padding:14px 16px; background:linear-gradient(90deg,#ea580c,#f97316); color:#fff; box-shadow:0 3px 8px rgba(0,0,0,0.2);"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#fff; color:#ea580c; font-weight:bold; font-size:17px; text-align:center; line-height:36px;">3</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:17px; font-weight:bold;">Primary pyroelectric effect</div></div>
+
+<div style="flex:1 1 300px; white-space:nowrap; font-size:0; border-radius:14px; padding:14px 16px; background:linear-gradient(90deg,#ea580c,#f97316); color:#fff; box-shadow:0 3px 8px rgba(0,0,0,0.2);"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#fff; color:#ea580c; font-weight:bold; font-size:17px; text-align:center; line-height:36px;">4</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:17px; font-weight:bold;">Secondary pyroelectric effect</div></div>
+
+<div style="flex:1 1 300px; white-space:nowrap; font-size:0; border-radius:14px; padding:14px 16px; background:linear-gradient(90deg,#0d9488,#14b8a6); color:#fff; box-shadow:0 3px 8px rgba(0,0,0,0.2);"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#fff; color:#0d9488; font-weight:bold; font-size:17px; text-align:center; line-height:36px;">5</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:17px; font-weight:bold;">Piezoresistive effect</div></div>
+
+<div style="flex:1 1 300px; white-space:nowrap; font-size:0; border-radius:14px; padding:14px 16px; background:linear-gradient(90deg,#2563eb,#0ea5e9); color:#fff; box-shadow:0 3px 8px rgba(0,0,0,0.2);"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#fff; color:#2563eb; font-weight:bold; font-size:17px; text-align:center; line-height:36px;">6</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:17px; font-weight:bold;">Semiconductors</div></div>
+
+<div style="flex:1 1 300px; white-space:nowrap; font-size:0; border-radius:14px; padding:14px 16px; background:linear-gradient(90deg,#2563eb,#0ea5e9); color:#fff; box-shadow:0 3px 8px rgba(0,0,0,0.2);"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#fff; color:#2563eb; font-weight:bold; font-size:17px; text-align:center; line-height:36px;">7</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:17px; font-weight:bold;">Ferroelectrics</div></div>
+
+<div style="flex:1 1 100%; border-radius:14px; padding:14px 16px; background:linear-gradient(90deg,#dc2626,#f43f5e); color:#fff; box-shadow:0 3px 8px rgba(0,0,0,0.2);">
+<div style="white-space:nowrap; font-size:0;"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#fff; color:#dc2626; font-weight:bold; font-size:17px; text-align:center; line-height:36px;">8</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:17px; font-weight:bold;">Thermoelectric effects</div></div>
+<div style="margin-top:10px; text-align:center;">
+<span style="display:inline-block; background:#fff; color:#991b1b; border-radius:20px; padding:6px 20px; margin:4px; font-weight:bold;">Seebeck Effect</span>
+<span style="display:inline-block; background:#fff; color:#991b1b; border-radius:20px; padding:6px 20px; margin:4px; font-weight:bold;">Thermocouple</span>
+<span style="display:inline-block; background:#fff; color:#991b1b; border-radius:20px; padding:6px 20px; margin:4px; font-weight:bold;">Peltier Effect</span>
+</div>
+</div>
+
+<div style="flex:1 1 300px; white-space:nowrap; font-size:0; border-radius:14px; padding:14px 16px; background:linear-gradient(90deg,#7c3aed,#a855f7); color:#fff; box-shadow:0 3px 8px rgba(0,0,0,0.2);"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#fff; color:#7c3aed; font-weight:bold; font-size:17px; text-align:center; line-height:36px;">9</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:17px; font-weight:bold;">Eigenfrequency Phenomenon</div></div>
+
+<div style="flex:1 1 300px; white-space:nowrap; font-size:0; border-radius:14px; padding:14px 16px; background:linear-gradient(90deg,#7c3aed,#a855f7); color:#fff; box-shadow:0 3px 8px rgba(0,0,0,0.2);"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#fff; color:#7c3aed; font-weight:bold; font-size:17px; text-align:center; line-height:36px;">10</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:17px; font-weight:bold;">The Sauerbrey equation</div></div>
+
+</div>
+
+---
+
