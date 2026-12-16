@@ -1513,3 +1513,223 @@ The **Thomson effect** does not need a junction of two materials.
 
 
 ---
+
+
+## <span style="color: blue">Thermoresistive Phenomenon</span>
+
+<div style="position:absolute; top:10px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+</div>
+
+<div style="background:linear-gradient(120deg,#ea580c,#dc2626 55%,#9333ea); color:#fff; border-radius:16px; padding:16px 22px; margin:1em 0; box-shadow:0 4px 12px rgba(220,38,38,0.35);">
+<div style="font-size:1.15em;">The thermoresistive phenomenon is the <b>change in the resistance</b> of conductive and semiconductor materials <b>under the influence of temperature</b>.</div>
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:300px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#ef4444,#f97316); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.2em;">Metals</div>
+<div style="padding:12px 16px; text-align:center;">
+<div style="white-space:nowrap; font-size:0; margin-bottom:10px;">
+<div style="display:inline-block; vertical-align:middle; width:38%; background:#f1f5f9; border-radius:12px; padding:8px 4px; font-size:14px; font-weight:bold;">Temperature<br><div style="display:inline-block; width:28px; height:38px; background:#dc2626; clip-path:polygon(28% 100%,72% 100%,72% 45%,100% 45%,50% 0,0 45%,28% 45%);"></div></div>
+<div style="display:inline-block; vertical-align:middle; width:14%; height:28px; margin:0 1%; background:#1f2937; clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:38%; background:#f1f5f9; border-radius:12px; padding:8px 4px; font-size:14px; font-weight:bold;">Resistance<br><div style="display:inline-block; width:28px; height:38px; background:#dc2626; clip-path:polygon(28% 100%,72% 100%,72% 45%,100% 45%,50% 0,0 45%,28% 45%);"></div></div>
+</div>
+due to an <b>increased number of collisions</b> between charge carriers and the lattice
+</div>
+</div>
+<div style="flex:1; min-width:300px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#2563eb,#0ea5e9); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.2em;">Semiconductors</div>
+<div style="padding:12px 16px; text-align:center;">
+<div style="white-space:nowrap; font-size:0; margin-bottom:10px;">
+<div style="display:inline-block; vertical-align:middle; width:38%; background:#f1f5f9; border-radius:12px; padding:8px 4px; font-size:14px; font-weight:bold;">Temperature<br><div style="display:inline-block; width:28px; height:38px; background:#dc2626; clip-path:polygon(28% 100%,72% 100%,72% 45%,100% 45%,50% 0,0 45%,28% 45%);"></div></div>
+<div style="display:inline-block; vertical-align:middle; width:14%; height:28px; margin:0 1%; background:#1f2937; clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:38%; background:#f1f5f9; border-radius:12px; padding:8px 4px; font-size:14px; font-weight:bold;">Resistance<br><div style="display:inline-block; width:28px; height:38px; background:#2563eb; clip-path:polygon(28% 0,72% 0,72% 55%,100% 55%,50% 100%,0 55%,28% 55%);"></div></div>
+</div>
+by the <b>change in the number of free charge carriers</b>
+</div>
+</div>
+</div>
+
+<div style="background:linear-gradient(90deg,#ef4444,#f97316); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(239,68,68,0.35);">1 · Thermoresistive effect in metals</div>
+
+<div style="border-left:8px solid #dc2626; background:linear-gradient(90deg,#fee2e2,#fef2f2); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+🌡️ The resistivity of <b>all metals and most alloys</b> depends on temperature. So they are used to create <b>sensitive elements of sensors for measuring temperature</b>: <b style="color:#b91c1c;">thermoresistive sensors</b>.
+</div>
+
+<div style="font-weight:bold; font-size:1.2em; color:#b91c1c; margin:1.6em 0 0.4em 0;">Narrow temperature range: a straight line</div>
+
+For most metals in a **narrow temperature range**, a straight-line (rectilinear-piecewise) approximation of the dependence is acceptable. The resistivity in this range is:
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.4em 0; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="text-align:center; font-size:1.8em; font-weight:bold; margin:6px 0 12px 0;"><i>ρ</i> = <span style="color:#7c3aed;"><i>ρ</i><sub>0</sub></span> [1 + <span style="color:#ea580c;"><i>α</i><sub>ρ,t</sub></span> (<i>t</i> − <i>t</i><sub>0</sub>)]</div>
+<div style="text-align:center; font-size:0.95em;">
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#7c3aed;"><i>ρ</i><sub>0</sub></b> = specific resistance at <i>t</i> = <i>t</i><sub>0</sub>, normally <i>t</i><sub>0</sub> = 0 °C</span>
+<span style="display:inline-block; background:#fff; border:2px solid #fdba74; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#ea580c;"><i>α</i><sub>ρ,t</sub></b> = average temperature coefficient of resistivity in the range (<i>t</i> − <i>t</i><sub>0</sub>)</span>
+</div>
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:280px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#7c3aed,#6366f1); color:#fff; padding:8px 16px; font-weight:bold;">The coefficient from two points</div>
+<div style="padding:12px 16px; text-align:center; font-size:1.5em; font-weight:bold;"><span style="color:#ea580c;"><i>α</i><sub>ρ,t</sub></span> = <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:2px solid #1f2937; padding:0 8px;"><i>ρ</i><sub>t</sub> − <i>ρ</i><sub>0</sub></span><span style="display:block; padding:0 8px;"><i>ρ</i><sub>0</sub> (<i>t</i> − <i>t</i><sub>0</sub>)</span></span></div>
+</div>
+<div style="flex:1; min-width:280px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#7c3aed,#6366f1); color:#fff; padding:8px 16px; font-weight:bold;">The coefficient as a slope</div>
+<div style="padding:12px 16px; text-align:center; font-size:1.5em; font-weight:bold;"><span style="color:#ea580c;"><i>α</i><sub>ρ,t</sub></span> = <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:2px solid #1f2937; padding:0 8px;">1</span><span style="display:block; padding:0 8px;"><i>ρ</i><sub>t</sub></span></span> · <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:2px solid #1f2937; padding:0 8px;">d<i>ρ</i></span><span style="display:block; padding:0 8px;">d<i>t</i></span></span></div>
+</div>
+</div>
+
+At the starting temperature **t = t<sub>0</sub>** the bracket [1 + α(t − t<sub>0</sub>)] equals 1, so ρ = ρ<sub>0</sub>.
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/line.1.png" alt="Thermoresistive effect in Metals" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://phys.libretexts.org/Bookshelves/University_Physics/Book%3A_Introductory_Physics_-_Building_Models_to_Describe_Our_World_(Martin_Neary_Rinaldo_and_Woodman)/19%3A_Electric_Current/19.03%3A_Ohms_Law" target="_blank"><i> Thermoresistive effect in Metals</i></a></div></div>
+
+
+
+<div style="font-weight:bold; font-size:1.2em; color:#b91c1c; margin:1.6em 0 0.4em 0;">Why does the resistivity of a metal grow?</div>
+
+The change in resistivity in conductors is mainly due to the **scattering of electrons** on the inhomogeneities of the crystal lattice, **caused by its thermal vibrations**. According to the electronic theory of metals:
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.4em 0; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="text-align:center; font-size:1.8em; font-weight:bold; margin:6px 0 12px 0;"><i>ρ</i> = <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:3px solid #1f2937; padding:0 10px;">2 <span style="color:#2563eb;"><i>m</i></span> <span style="color:#16a34a;"><i>V</i><sub>T</sub></span></span><span style="display:block; padding:0 10px;"><i>e</i><sup>2</sup> <i>n</i> <span style="color:#dc2626;"><i>λ</i><sub>CP</sub></span></span></span></div>
+<div style="text-align:center; font-size:0.95em;">
+<span style="display:inline-block; background:#fff; border:2px solid #93c5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#2563eb;"><i>m</i></b> = mass of an electron</span>
+<span style="display:inline-block; background:#fff; border:2px solid #86efac; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#16a34a;"><i>V</i><sub>T</sub></b> = average speed of the thermal motion of an electron inside the metal</span>
+<span style="display:inline-block; background:#fff; border:2px solid #fca5a5; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#dc2626;"><i>λ</i><sub>CP</sub></b> = electron mean free path</span>
+<span style="display:inline-block; background:#fff; border:2px solid #cbd5e1; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>e</i></b> = electron charge, <b><i>n</i></b> = number of free electrons per volume</span>
+</div>
+</div>
+
+<div style="text-align:center; white-space:nowrap; font-size:0; margin:1.4em 0;">
+<div style="display:inline-block; vertical-align:middle; width:29%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#fee2e2,#fecaca); border:2px solid #f87171; border-radius:14px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(239,68,68,0.25);"><b style="color:#b91c1c;">Temperature rises</b><br>the lattice oscillations increase</div>
+<div style="display:inline-block; vertical-align:middle; width:6%; height:36px; margin:0 1%; background:linear-gradient(90deg,#ef4444,#f97316); clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:29%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#fef3c7,#fde68a); border:2px solid #fbbf24; border-radius:14px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(245,158,11,0.25);"><b style="color:#b45309;">Mean free path λ<sub>CP</sub> decreases</b><br>the number of free electrons stays the same</div>
+<div style="display:inline-block; vertical-align:middle; width:6%; height:36px; margin:0 1%; background:linear-gradient(90deg,#f97316,#dc2626); clip-path:polygon(0 28%,62% 28%,62% 0,100% 50%,62% 100%,62% 72%,0 72%);"></div>
+<div style="display:inline-block; vertical-align:middle; width:25%; white-space:normal; font-size:clamp(11px,1.6vw,16px); background:linear-gradient(135deg,#fecaca,#fca5a5); border:2px solid #ef4444; border-radius:14px; padding:12px 6px; color:#1f2937; box-shadow:0 3px 8px rgba(239,68,68,0.3);"><b style="color:#991b1b;">Resistivity increases</b></div>
+</div>
+
+<div style="font-weight:bold; font-size:1.2em; color:#b91c1c; margin:1.6em 0 0.4em 0;">Wide temperature range: a polynomial</div>
+
+In a **wide temperature range**, the dependence of the resistivity on temperature is described by a polynomial:
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.4em 0; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="text-align:center; font-size:1.6em; font-weight:bold; margin:6px 0 12px 0;"><i>ρ</i> = <span style="color:#7c3aed;"><i>ρ</i><sub>0</sub></span> [1 + <span style="color:#ea580c;"><i>α</i><sub>1</sub></span> (<i>t</i> − <i>t</i><sub>0</sub>) + <span style="color:#ea580c;"><i>α</i><sub>2</sub></span> (<i>t</i> − <i>t</i><sub>0</sub>)<sup>2</sup> + …]</div>
+<div style="text-align:center; font-size:0.95em;">
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#7c3aed;"><i>ρ</i><sub>0</sub></b> = specific resistance at <i>t</i> = <i>t</i><sub>0</sub></span>
+<span style="display:inline-block; background:#fff; border:2px solid #cbd5e1; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>t</i><sub>0</sub></b> = initial temperature value, °C</span>
+<span style="display:inline-block; background:#fff; border:2px solid #fdba74; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#ea580c;"><i>α</i><sub>1</sub>, <i>α</i><sub>2</sub>, …</b> = power temperature coefficients of the electrical resistance of the material</span>
+</div>
+</div>
+
+<div style="background:linear-gradient(90deg,#2563eb,#0d9488); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(37,99,235,0.35);">2 · Thermoresistive effect in semiconductors</div>
+
+<div style="border-left:8px solid #2563eb; background:linear-gradient(90deg,#dbeafe,#f0f9ff); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+When the temperature of a semiconductor changes, the <b>concentration of electrons and holes</b> and their <b>mobility</b> change. The resistivity changes <b>mainly</b> because the <b>concentration of charge carriers</b> changes.
+</div>
+
+<div style="font-weight:bold; font-size:1.2em; color:#1d4ed8; margin:1.6em 0 0.4em 0;">First: why are there so few free charge carriers?</div>
+
+<div style="white-space:nowrap; font-size:0; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#4f46e5; color:#fff; font-weight:bold; font-size:16px; text-align:center; line-height:36px;">1</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:16px; line-height:1.4;">The <b>intrinsic conductivity is low</b>.</div></div>
+
+<div style="white-space:nowrap; font-size:0; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#4f46e5; color:#fff; font-weight:bold; font-size:16px; text-align:center; line-height:36px;">2</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:16px; line-height:1.4;">There is a <b>band gap (0.1 eV … 3 eV)</b>. It can be overcome by <b>thermal or light energy (a photon)</b>.</div></div>
+
+<div style="white-space:nowrap; font-size:0; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#4f46e5; color:#fff; font-weight:bold; font-size:16px; text-align:center; line-height:36px;">3</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:16px; line-height:1.4;">An electron travels from the <b>valence band (VB)</b> to the <b>conduction band (CB)</b> and contributes to the intrinsic electric conductivity.</div></div>
+
+<div style="white-space:nowrap; font-size:0; margin:10px 0; background:#f8fafc; border:2px solid #e2e8f0; border-radius:10px; padding:10px 14px; color:#1f2937;"><div style="display:inline-block; vertical-align:middle; width:36px; height:36px; border-radius:50%; background:#4f46e5; color:#fff; font-weight:bold; font-size:16px; text-align:center; line-height:36px;">4</div><div style="display:inline-block; vertical-align:middle; width:calc(100% - 52px); margin-left:14px; white-space:normal; font-size:16px; line-height:1.4;">The gap left in the VB is a <b>defect electron / hole</b>. Neighboring electrons fill it, so the <b>"hole is mobile"</b>.</div></div>
+
+<div style="margin:1.4em auto; max-width:400px; color:#1f2937; text-align:center;">
+<div style="font-weight:bold; margin-bottom:4px;">Conduction band (CB)</div>
+<div style="background:linear-gradient(90deg,#6366f1,#818cf8); border-radius:8px; height:46px; line-height:44px;"><span style="display:inline-block; width:24px; height:24px; line-height:20px; border:2px solid #1f2937; border-radius:50%; background:#fff; font-weight:bold; font-size:16px;">−</span></div>
+<div style="height:74px; padding-top:6px;"><div style="display:inline-block; vertical-align:middle; width:34px; height:62px; background:#f59e0b; clip-path:polygon(28% 100%,72% 100%,72% 45%,100% 45%,50% 0,0 45%,28% 45%);"></div><div style="display:inline-block; vertical-align:middle; margin-left:12px; text-align:left; font-size:0.9em;"><b>band gap</b> 0.1 eV … 3 eV<br>overcome by thermal or light energy</div></div>
+<div style="background:linear-gradient(90deg,#86efac,#4ade80); border-radius:8px; padding:8px; line-height:34px;"><span style="display:inline-block; width:24px; height:24px; line-height:20px; border:2px solid #1f2937; border-radius:50%; background:#fff; font-weight:bold; font-size:16px; margin:3px;">−</span><span style="display:inline-block; width:24px; height:24px; line-height:20px; border:2px solid #1f2937; border-radius:50%; background:#fff; font-weight:bold; font-size:16px; margin:3px;">−</span><span style="display:inline-block; width:24px; height:24px; line-height:20px; border:2px solid #b91c1c; border-radius:50%; background:#fecaca; font-weight:bold; font-size:16px; margin:3px;">+</span><span style="display:inline-block; width:24px; height:24px; line-height:20px; border:2px solid #1f2937; border-radius:50%; background:#fff; font-weight:bold; font-size:16px; margin:3px;">−</span><span style="display:inline-block; width:24px; height:24px; line-height:20px; border:2px solid #1f2937; border-radius:50%; background:#fff; font-weight:bold; font-size:16px; margin:3px;">−</span><span style="display:inline-block; width:24px; height:24px; line-height:20px; border:2px solid #1f2937; border-radius:50%; background:#fff; font-weight:bold; font-size:16px; margin:3px;">−</span></div>
+<div style="font-weight:bold; margin-top:4px;">Valence band (VB)</div>
+<div style="font-size:0.85em; margin-top:10px;"><span style="display:inline-block; vertical-align:middle; width:20px; height:20px; line-height:16px; border:2px solid #1f2937; border-radius:50%; background:#fff; font-weight:bold; font-size:14px;">−</span> electron<span style="display:inline-block; vertical-align:middle; width:30px;"></span><span style="display:inline-block; vertical-align:middle; width:20px; height:20px; line-height:16px; border:2px solid #b91c1c; border-radius:50%; background:#fecaca; font-weight:bold; font-size:14px;">+</span> hole</div>
+</div>
+
+<div style="font-weight:bold; font-size:1.2em; color:#1d4ed8; margin:1.6em 0 0.4em 0;">What happens when the temperature rises?</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:260px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#2563eb,#0ea5e9); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">Pure semiconductors</div>
+<div style="padding:12px 16px;">More electrons from the <b>valence band</b> overcome the band gap and fall into the <b>conduction band</b>.</div>
+</div>
+<div style="flex:1; min-width:260px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#0d9488,#16a34a); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">Impurity semiconductors</div>
+<div style="padding:12px 16px;">The number of <b>activated donor or acceptor atoms</b> increases.</div>
+</div>
+</div>
+
+The number of free charge carriers increases with temperature according to:
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.4em 0; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="text-align:center; font-size:1.8em; font-weight:bold; margin:6px 0 12px 0;"><i>n</i> = <i>n</i><sub>0</sub> · <i>e</i><sup>−<span style="color:#ea580c;"><i>W</i></span> / 2<i>k</i><span style="color:#dc2626;"><i>T</i></span></sup></div>
+<div style="text-align:center; font-size:0.95em;">
+<span style="display:inline-block; background:#fff; border:2px solid #fdba74; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#ea580c;"><i>W</i></b> = activation energy</span>
+<span style="display:inline-block; background:#fff; border:2px solid #c4b5fd; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>k</i></b> = Boltzmann constant</span>
+<span style="display:inline-block; background:#fff; border:2px solid #fca5a5; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#dc2626;"><i>T</i></b> = temperature in K</span>
+<span style="display:inline-block; background:#fff; border:2px solid #cbd5e1; border-radius:20px; padding:3px 12px; margin:4px;"><b><i>n</i><sub>0</sub></b> = constant factor</span>
+</div>
+</div>
+
+The resistivity of a semiconductor therefore depends on temperature like this:
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.4em 0; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="text-align:center; font-size:1.8em; font-weight:bold; margin:6px 0 12px 0;"><i>ρ</i> = <i>A</i> · <i>e</i><sup><i>W</i> / 2<i>kT</i></sup> = <i>A</i> · <i>e</i><sup><span style="color:#16a34a;"><i>b</i></span> / <i>T</i></sup></div>
+<div style="text-align:center; font-size:0.95em;">
+<span style="display:inline-block; background:#fff; border:2px solid #86efac; border-radius:20px; padding:3px 12px; margin:4px;"><b style="color:#16a34a;"><i>b</i></b> = <i>W</i> / 2<i>k</i> (a constant of the material)</span>
+</div>
+</div>
+
+Now the **temperature coefficient** of the semiconductor resistivity:
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.4em 0; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="text-align:center; font-size:1.5em; font-weight:bold; margin:6px 0 12px 0;"><span style="color:#ea580c;"><i>α</i><sub>ρ,T</sub></span> = <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:2px solid #1f2937; padding:0 8px;">1</span><span style="display:block; padding:0 8px;"><i>ρ</i></span></span> · <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:2px solid #1f2937; padding:0 8px;">d<i>ρ</i></span><span style="display:block; padding:0 8px;">d<i>T</i></span></span> = − <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:2px solid #1f2937; padding:0 8px;">1</span><span style="display:block; padding:0 8px;"><i>A</i> <i>e</i><sup><i>b</i>/<i>T</i></sup></span></span> · <i>A</i> <i>e</i><sup><i>b</i>/<i>T</i></sup> · <i>b</i> <i>T</i><sup>−2</sup> = <span style="color:#16a34a;">− <span style="display:inline-block; vertical-align:middle; text-align:center;"><span style="display:block; border-bottom:2px solid #1f2937; padding:0 8px;"><i>b</i></span><span style="display:block; padding:0 8px;"><i>T</i><sup>2</sup></span></span></span></div>
+</div>
+
+<div style="border-left:8px solid #0284c7; background:linear-gradient(90deg,#e0f2fe,#f0f9ff); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+<div style="font-weight:bold; color:#0369a1;">💡 What does the minus sign mean?</div>
+The coefficient is <b>negative</b>: the resistivity of a semiconductor <b>decreases</b> when the temperature rises. This matches the blue arrow pointing down at the top of this page.
+</div>
+
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/line.2.png" alt="Thermoresistive effect in semiconductors" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px;"><a href="https://siblec.ru/estestvennye-nauki/optika?view=article&id=606:4-eksperimentalnye-metody-issledovaniya-poluprovodnikov&catid=92" target="_blank"><i> Thermoresistive effect in semiconductors</i></a></div></div>
+
+
+
+<div style="background:linear-gradient(90deg,#4f46e5,#2563eb); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(79,70,229,0.35);">3 · Metals and semiconductors compared</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:280px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#ef4444,#f97316); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.15em;">Metals</div>
+<div style="padding:10px 16px;"><b style="color:#b91c1c;">Temperature ↑:</b> resistance <b>↑</b><br><b style="color:#b91c1c;">Reason:</b> more collisions between charge carriers and the lattice<br><b style="color:#b91c1c;">Free electrons:</b> the number stays the same<br><b style="color:#b91c1c;">Used for:</b> thermoresistive temperature sensors</div>
+</div>
+<div style="flex:1; min-width:280px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#2563eb,#0ea5e9); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.15em;">Semiconductors</div>
+<div style="padding:10px 16px;"><b style="color:#1d4ed8;">Temperature ↑:</b> resistance <b>↓</b><br><b style="color:#1d4ed8;">Reason:</b> change in the number of free charge carriers<br><b style="color:#1d4ed8;">Free carriers:</b> the number increases<br><b style="color:#1d4ed8;">Coefficient:</b> α = − b / T²</div>
+</div>
+</div>
+
+<div style="border-top:4px solid #4f46e5; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#4338ca;">Check yourself</div>
+</div>
+
+When the temperature rises, what happens to the resistance of a metal and of a semiconductor?
+
+[[ both go up | both go down | (metal: up, semiconductor: down) | metal: down, semiconductor: up ]]
+*****************************************************************
+
+In a **metal** the resistance goes **up** (more collisions with the lattice). In a **semiconductor** it goes **down** (more free charge carriers).
+
+*****************************************************************
+
+What is mainly responsible for the change of the resistivity of a semiconductor?
+
+[[ more collisions with the lattice | (a change in the number of free charge carriers) | a shorter mean free path of the electrons ]]
+*****************************************************************
+
+In semiconductors it is mainly the **concentration of free charge carriers**. In metals, the number of free electrons stays the same, and the collisions with the lattice change.
+
+*****************************************************************
+
+---
+
