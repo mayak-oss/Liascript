@@ -65,7 +65,6 @@ Which light has more energy per photon?
 *****************************************************************
 
 ---
-
 ## <span style="color: blue">Light Conduction and Snell's Law</span>
 
 <div style="position:absolute; top:clamp(-4px, calc(1.6vw - 10px), 10px); right:10px; z-index:1000;">
@@ -82,7 +81,7 @@ Which light has more energy per photon?
 
 <div style="background:linear-gradient(90deg,#2563eb,#0ea5e9); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.3em; font-weight:bold;">1 · Snell's law of refraction</div>
 
-<div style="text-align:center; margin:1em 0;"><img src="../Images/snell.main.svg" alt="A ray goes from water into air. One part is reflected, the other part is refracted away from the normal." style="max-width:620px; width:100%;"></div>
+<div style="text-align:center; margin:1em 0;"><img src="../Images2/ray.png" alt="A ray goes from water into air. One part is reflected, the other part is refracted away from the normal." style="max-width:620px; width:100%;"></div>
 
 <div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.2em 0; text-align:center; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
 <div style="font-size:1.8em; font-weight:bold; margin:4px 0 10px 0;"><i>n</i><sub>1</sub> · sin <i>θ</i><sub>1</sub> = <i>n</i><sub>2</sub> · sin <i>θ</i><sub>2</sub></div>
@@ -102,15 +101,15 @@ Light goes from water (*n*<sub>1</sub>) into air (*n*<sub>2</sub>), so *n*<sub>1
 <div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
 <div style="flex:1; min-width:230px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
 <div style="background:linear-gradient(90deg,#15803d,#22c55e); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">① It passes</div>
-<div style="padding:12px 14px; text-align:center;"><img src="../Images/snell.pass.svg" alt="Small angle: the ray passes into the air" style="width:100%;"><div style="font-size:1.2em; font-weight:bold; color:#15803d;"><i>θ</i><sub>c</sub> > <i>θ</i><sub>1</sub></div>The ray leaves the water and bends <b>away from the normal</b>. A small part is reflected.</div>
+<div style="padding:12px 14px; text-align:center;"><img src="../Images2/raypass.png" alt="Small angle: the ray passes into the air" style="width:100%;"><div style="font-size:1.2em; font-weight:bold; color:#15803d;"><i>θ</i><sub>c</sub> > <i>θ</i><sub>1</sub></div>The ray leaves the water and bends <b>away from the normal</b>. A small part is reflected.</div>
 </div>
 <div style="flex:1; min-width:230px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
 <div style="background:linear-gradient(90deg,#c2410c,#f97316); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">② Critical angle</div>
-<div style="padding:12px 14px; text-align:center;"><img src="../Images/snell.critical.svg" alt="Critical angle: the ray travels along the boundary" style="width:100%;"><div style="font-size:1.2em; font-weight:bold; color:#c2410c;"><i>θ</i><sub>1</sub> = <i>θ</i><sub>c</sub></div>The refracted ray travels <b>along the boundary</b>, so <i>θ</i><sub>2</sub> = 90°.</div>
+<div style="padding:12px 14px; text-align:center;"><img src="../Images2/raycrit.png" alt="Critical angle: the ray travels along the boundary" style="width:100%;"><div style="font-size:1.2em; font-weight:bold; color:#c2410c;"><i>θ</i><sub>1</sub> = <i>θ</i><sub>c</sub></div>The refracted ray travels <b>along the boundary</b>, so <i>θ</i><sub>2</sub> = 90°.</div>
 </div>
 <div style="flex:1; min-width:230px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
 <div style="background:linear-gradient(90deg,#b91c1c,#ef4444); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">③ Total internal reflection</div>
-<div style="padding:12px 14px; text-align:center;"><img src="../Images/snell.total.svg" alt="Large angle: the ray is completely reflected" style="width:100%;"><div style="font-size:1.2em; font-weight:bold; color:#b91c1c;"><i>θ</i><sub>3</sub> > <i>θ</i><sub>c</sub></div>The ray <b>cannot pass</b>. It is entirely reflected back into the water.</div>
+<div style="padding:12px 14px; text-align:center;"><img src="../Images2/raytotal.png" alt="Large angle: the ray is completely reflected" style="width:100%;"><div style="font-size:1.2em; font-weight:bold; color:#b91c1c;"><i>θ</i><sub>3</sub> > <i>θ</i><sub>c</sub></div>The ray <b>cannot pass</b>. It is entirely reflected back into the water.</div>
 </div>
 </div>
 
@@ -154,7 +153,7 @@ $$
 
 **Where is it used?** In **optical fibers**. The axial part of the fiber (the **core**) is made of glass with a higher refractive index than the surrounding **cladding**. The light is reflected again and again and stays in the core.
 
-<div style="text-align:center; margin:1em 0;"><img src="../Images/fiber.reflection.svg" alt="Light ray in an optical fiber, reflected between core and cladding" style="max-width:700px; width:100%;"></div>
+<div style="text-align:center; margin:1em 0;"><img src="../Images2/fib.png" alt="Light ray in an optical fiber, reflected between core and cladding" style="max-width:700px; width:100%;"></div>
 
 <div style="background:linear-gradient(90deg,#0f766e,#2563eb); color:#fff; border-radius:12px; padding:10px 18px; margin:2.5em 0 1em 0; font-size:1.4em; font-weight:bold; box-shadow:0 3px 8px rgba(13,148,136,0.35);">📝 Mini exam: Snell's law · 12 points</div>
 
@@ -252,4 +251,147 @@ sin *θ*<sub>c</sub> = 1.46 / 1.48 = 0.9865, so *θ*<sub>c</sub> = arcsin 0.9865
 
 ---
 
+## <span style="color: blue">Optical Fibres</span>
 
+<div style="position:absolute; top:clamp(-4px, calc(1.6vw - 10px), 10px); right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="width:clamp(80px, 13vw, 200px);">
+</div>
+
+<div style="background:linear-gradient(120deg,#0f766e,#0891b2 50%,#2563eb); color:#fff; border-radius:16px; padding:16px 22px; margin:1em 0; box-shadow:0 4px 12px rgba(8,145,178,0.35);">
+<div style="font-size:1.15em;">We focus on the <b>light conduction phenomenon</b>: the incident light is <b>"enclosed"</b> in an optically dense medium and travels forward by <b>multiple total reflections</b>.</div>
+<div style="margin-top:10px; font-size:1.2em;">➜ The most common sensors of this kind are <b>optical fibres</b>.</div>
+</div>
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/fibre.bundle.jpg" alt="A bundle of glowing optical fibres" style="max-width:420px; width:100%; border-radius:12px;"></div>
+
+<div style="background:linear-gradient(90deg,#0891b2,#06b6d4); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.3em; font-weight:bold;">1 · Why use light guides as sensors?</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:240px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#0f766e,#14b8a6); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">📏 Long and curved paths</div>
+<div style="padding:12px 16px;">Large and curved distances between the <b>analyte</b> and the <b>sensor</b> can be covered.</div>
+</div>
+<div style="flex:1; min-width:240px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#2563eb,#0ea5e9); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">🔧 Two setups</div>
+<div style="padding:12px 16px;"><b>Cylindrical</b> shape: the optical fibre<br><b>Planar</b> shape: a flat waveguide on a base</div>
+</div>
+</div>
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/light.guides.png" alt="Light guides in cylindrical shape (core, cladding, coating) and planar shape (waveguide with coupling prisms on a base)" style="max-width:720px; width:100%;"><div style="font-size:0.9em; margin-top:6px; color:#475569;"><i>Light guides in cylindrical and planar shape</i> · Peter Gründler: Chemical Sensors, p. 199</div></div>
+
+<details>
+<summary><span style="color:#0f766e;"><b>Analyte</b></span></summary>
+
+The <span style="color:#0f766e;"><b>analyte</b></span> is the substance that we want to detect or measure, for example oxygen in a gas or a molecule in a solution.
+
+</details>
+
+<details>
+<summary><span style="color:#0f766e;"><b>Coupling prisms</b></span></summary>
+
+In the planar setup, the light cannot simply enter from the side. The <span style="color:#0f766e;"><b>coupling prisms</b></span> bring the light into the waveguide at the right angle, and take it out again at the other end.
+
+</details>
+
+<div style="background:linear-gradient(90deg,#c2410c,#f97316); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.3em; font-weight:bold;">2 · How is an optical fibre built?</div>
+
+An optical fibre is a **cylindrical light guide**. It has three layers, from the inside to the outside:
+
+<div style="display:flex; flex-wrap:wrap; gap:12px; margin:1.2em 0;">
+<div style="flex:1; min-width:200px; border-radius:14px; background:linear-gradient(135deg,#fef3c7,#fde68a); border:2px solid #f59e0b; color:#1f2937; padding:12px 16px; text-align:center;">
+<div style="font-size:1.6em;">🟡</div>
+<div><b style="color:#b45309;">Core</b></div>
+<div>carries the light</div>
+</div>
+<div style="flex:1; min-width:200px; border-radius:14px; background:linear-gradient(135deg,#dbeafe,#bfdbfe); border:2px solid #3b82f6; color:#1f2937; padding:12px 16px; text-align:center;">
+<div style="font-size:1.6em;">🔵</div>
+<div><b style="color:#1d4ed8;">Cladding</b></div>
+<div>surrounds the core and reflects the light back</div>
+</div>
+<div style="flex:1; min-width:200px; border-radius:14px; background:linear-gradient(135deg,#e5e7eb,#d1d5db); border:2px solid #4b5563; color:#1f2937; padding:12px 16px; text-align:center;">
+<div style="font-size:1.6em;">⚫</div>
+<div><b style="color:#374151;">Coating (jacket)</b></div>
+<div>light-impermeable protective layer</div>
+</div>
+</div>
+
+<div style="background:linear-gradient(135deg,#ede9fe,#f5f3ff); border:2px solid #c4b5fd; color:#1f2937; border-radius:14px; padding:14px 18px; margin:1.2em 0; text-align:center; box-shadow:0 3px 10px rgba(124,58,237,0.2);">
+<div style="font-size:1.8em; font-weight:bold;"><i>n</i><sub>core</sub> > <i>n</i><sub>cladding</sub></div>
+<div style="margin-top:6px;">This is condition 2 for total internal reflection from the previous page.</div>
+</div>
+
+**Materials used:**
+<span style="display:inline-block; background:#fff; border:2px solid #fdba74; border-radius:20px; padding:3px 12px; margin:4px;">fused silica</span>
+<span style="display:inline-block; background:#fff; border:2px solid #93c5fd; border-radius:20px; padding:3px 12px; margin:4px;">glasses</span>
+<span style="display:inline-block; background:#fff; border:2px solid #86efac; border-radius:20px; padding:3px 12px; margin:4px;">specific polymers</span>
+
+<div style="border-left:8px solid #ea580c; background:linear-gradient(90deg,#ffedd5,#fff7ed); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0; box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+⚠️ The light beams are reflected back towards the inside of the guide by total internal reflection, but only if the fibre is <b>not bowed strongly</b>.
+</div>
+
+<details>
+<summary><span style="color:#c2410c;"><b>Why does a strong bend let light escape?</b></span></summary>
+
+When the fibre is bent strongly, the ray hits the cladding at a <b>steeper</b> angle. The angle of incidence becomes <b>smaller than the critical angle</b>, so condition 1 for total internal reflection is no longer met. Part of the light then <span style="color:#c2410c;"><b>passes into the cladding</b></span> and is lost.
+
+</details>
+
+<div style="background:linear-gradient(90deg,#7c3aed,#db2777); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.3em; font-weight:bold;">3 · The alternative theory: modes</div>
+
+So far we described the light as **rays** (corpuscular approach). There is an alternative theory of light propagation in a fibre, based on **modes**.
+
+<div style="border-left:8px solid #7c3aed; background:linear-gradient(90deg,#ede9fe,#f5f3ff); color:#1f2937; border-radius:12px; padding:12px 18px; margin:1.2em 0;">
+<b style="color:#6d28d9;">Mode</b> = spatial wave distribution, that is, the way the light wave is spread out in the cross-section of the fibre.
+</div>
+
+This gives two types of optical fibres:
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin:1.2em 0;">
+<div style="flex:1; min-width:240px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#7c3aed,#a855f7); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">Single-mode fibre</div>
+<div style="padding:12px 16px;">very thin core, here <b>8 µm</b><br>carries only <b>one</b> mode</div>
+</div>
+<div style="flex:1; min-width:240px; border-radius:14px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,0.18); background:#fff; color:#1f2937;">
+<div style="background:linear-gradient(90deg,#db2777,#f43f5e); color:#fff; padding:8px 16px; font-weight:bold; font-size:1.1em;">Multimode fibre</div>
+<div style="padding:12px 16px;">thicker core, here <b>65 µm</b><br>carries <b>many</b> modes</div>
+</div>
+</div>
+
+<div style="text-align:center; margin:1em 0;"><img src="../Images/fibre.modes.png" alt="Top: single-mode optical fibre with 8 µm core, bottom: multimode fibre with 65 µm core, both 125 µm cladding" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px; color:#475569;"><i>Top: single-mode fibre, bottom: multimode fibre (cladding diameter 125 µm in both)</i> · Peter Gründler: Chemical Sensors, p. 201</div></div>
+
+We look at both types in detail on the **next page**.
+
+<div style="border-top:4px solid #0f766e; margin-top:2em; padding-top:10px;">
+<div style="font-size:1.5em; font-weight:bold; color:#0f766e;">Check yourself</div>
+</div>
+
+Which part of an optical fibre has the **highest** refractive index?
+
+[[ the cladding | (the core) | the coating ]]
+[[?]] The light must be totally reflected when it goes from this part into the next one.
+*****************************************************************
+
+**The core.** Total internal reflection only happens when light goes from a higher to a lower refractive index, so *n*<sub>core</sub> > *n*<sub>cladding</sub>.
+
+*****************************************************************
+
+What happens when an optical fibre is **bent very strongly**?
+
+[[ the light becomes faster | (part of the light escapes from the core) | the core gets a higher refractive index ]]
+[[?]] Think about the angle at which the ray hits the cladding.
+*****************************************************************
+
+The angle of incidence drops **below the critical angle**, so total internal reflection fails and part of the light escapes.
+
+*****************************************************************
+
+Which type of fibre has the **thinner** core?
+
+[[ (single-mode fibre) | multimode fibre ]]
+*****************************************************************
+
+The **single-mode fibre** (8 µm here). The thin core allows only one mode.
+
+*****************************************************************
+
+---
