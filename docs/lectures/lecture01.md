@@ -933,6 +933,8 @@ From Latin: <b>"in place"</b>. The sample is not moved somewhere else for measur
 
 ## <span style="color:blue;">Biosensing in Practice</span>
 
+<a href="../index.html?contents.md" target="_self">← All lectures</a>
+
 <div style="position:absolute; top:2px; right:10px; z-index:1000;">
 <img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
