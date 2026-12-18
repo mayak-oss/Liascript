@@ -1,8 +1,7 @@
 ## <span style="color: blue">Transduction Phenomena</span>
 
-<a href="../index.html?contents.md" target="_self">← All lectures</a>
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 
