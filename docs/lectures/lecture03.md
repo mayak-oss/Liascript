@@ -264,7 +264,7 @@ sin *θ*<sub>c</sub> = 1.46 / 1.48 = 0.9865, so *θ*<sub>c</sub> = arcsin 0.9865
 
 <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:16px; margin:1.2em 0;">
 <div style="text-align:center;">
-<img src="../Images2/fib.gif" alt="Animation of light travelling through optical fibres" style="height:280px; max-width:100%; object-fit:cover; border-radius:12px; box-shadow:0 3px 10px rgba(0,0,0,0.25);">
+<video src="../Images2/fibgif.mp4" autoplay loop muted playsinline style="height:280px; max-width:100%; object-fit:cover; border-radius:12px; box-shadow:0 3px 10px rgba(0,0,0,0.25);"></video>
 <div style="font-size:0.85em; margin-top:6px; color:#475569;"><a href="https://www.pexels.com/video/a-photo-of-a-fiber-optic-cable-with-lights-20523328/" target="_blank"><i>Optical fibres</i></a></div>
 </div>
 <div style="text-align:center;">
