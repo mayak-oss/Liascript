@@ -1,9 +1,10 @@
 ## <span style="color: blue">Transduction Phenomena</span>
 
+<a href="../index.html?contents.md" target="_self">← All lectures</a>
+
 <div style="position:absolute; top:2px; right:10px; z-index:1000;">
 <img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
-
 
 In Lecture 1 we saw that a sensor turns a stimulus into an electrical signal. The **transduction phenomena** are the physical effects that make this possible. Here are the 13 effects from the list, sorted by what causes them. This lecture explains six of them in detail.
 
@@ -135,8 +136,9 @@ In Lecture 1 we saw that a sensor turns a stimulus into an electrical signal. Th
 ---
 
 ## <span style="color: blue">Piezoelectric Phenomenon</span>
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="display:flex; flex-wrap:wrap; gap:10px; margin:1em 0;">
@@ -260,8 +262,8 @@ In the picture above, (b) shows the structure below the critical temperature T<s
 
 ## <span style="color: blue">Direct and Reverse Effect</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="max-width:520px; margin:1.5em auto; text-align:center;">
@@ -376,8 +378,8 @@ The <b>coefficient <i>d</i></b> is the <b>same for the direct and the reverse pi
 
 ## <span style="color: blue">Piezoelectric Applications</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="border-left:6px solid #dc2626; background:#fee2e2; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
@@ -450,8 +452,8 @@ Everything on the left side <b>measures</b> something: a force goes in, an elect
 
 ## <span style="color: blue">Pyroelectric Phenomenon</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="border-top:4px solid #ca8a04; margin-top:1.5em; padding-top:10px;">
@@ -552,8 +554,8 @@ It works like the piezoelectric effect, but the trigger is <b>temperature instea
 
 ## <span style="color: blue">Primary and Secondary Effect</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="border-top:4px solid #ca8a04; margin-top:1.5em; padding-top:10px;">
@@ -665,8 +667,8 @@ A pyroelectric detector contains a <b>cap with an infrared broadband filter</b>,
 
 ## <span style="color: blue">Piezoresistive Phenomenon</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="border-left:6px solid #4f46e5; background:#e0e7ff; color:#1f2937; border-radius:10px; padding:12px 18px; margin:1.2em 0;">
@@ -776,8 +778,8 @@ When the conductive elements are stretched, their length [[ (increases) | decrea
 
 ## <span style="color: blue">Piezoresistive Example: Gold Wire</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 Let's put numbers on the piezoresistive effect: we **calculate the resistance of two thin gold wires** on a thin membrane (PDMS) and compare it with the measurement.
@@ -944,8 +946,8 @@ In metals, the resistance changes because of changes in [[ (geometry) | the spec
 
 ## <span style="color: blue">Thermoelectric Phenomenon</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 The term "thermoelectric effect" includes **three separately identified effects**. Here is the big picture first, then you explore each one.
@@ -1058,8 +1060,8 @@ Which two effects are opposites of each other?
 
 ## <span style="color: blue">Seebeck Effect</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 The Seebeck effect turns a **temperature difference into a voltage**. On this page: the definition, the mechanism behind it, and its simplest application, the **thermocouple**.
@@ -1317,8 +1319,8 @@ Switch to the chart to compare the voltage at the top of each range. Note: each 
 
 ## <span style="color: blue">Peltier and Thomson Effects</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="background:linear-gradient(120deg,#4f46e5,#2563eb 55%,#0ea5e9); color:#fff; border-radius:16px; padding:16px 22px; margin:1em 0; box-shadow:0 4px 12px rgba(145, 73, 245, 0.7);">
@@ -1510,14 +1512,13 @@ The **Thomson effect** does not need a junction of two materials.
 
 *****************************************************************
 
-
 ---
 
 
 ## <span style="color: blue">Thermoresistive Phenomenon</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="background:linear-gradient(120deg,#ea580c,#dc2626 55%,#9333ea); color:#fff; border-radius:16px; padding:16px 22px; margin:1em 0; box-shadow:0 4px 12px rgba(220,38,38,0.35);">
@@ -1734,8 +1735,8 @@ In semiconductors it is mainly the **concentration of free charge carriers**. In
 
 ## <span style="color: blue">Eigenfrequency and QCM</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="background:linear-gradient(120deg,#4f46e5,#7c3aed 55%,#db2777); color:#fff; border-radius:16px; padding:16px 22px; margin:1em 0; box-shadow:0 4px 12px rgba(124,58,237,0.35);">
@@ -1959,8 +1960,8 @@ The equation is only valid for **thin, rigid and firmly attached** layers. For a
 
 ## <span style="color: blue">Thermoelectrics in Practice</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="background:linear-gradient(120deg,#ea580c,#dc2626 50%,#16a34a); color:#fff; border-radius:16px; padding:16px 22px; margin:1em 0; box-shadow:0 4px 12px rgba(220,38,38,0.35);">
@@ -2058,8 +2059,8 @@ The **Seebeck effect**: a temperature difference between two junctions of differ
 <div style="font-size:1.5em; font-weight:bold; color:#4338ca;">Terms</div>
 </div>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <div style="display:flex; flex-wrap:wrap; gap:14px; margin:1.4em 0;">
@@ -2094,4 +2095,3 @@ The **Seebeck effect**: a temperature difference between two junctions of differ
 </div>
 
 ---
-
