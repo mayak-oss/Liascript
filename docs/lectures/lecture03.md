@@ -262,7 +262,16 @@ sin *θ*<sub>c</sub> = 1.46 / 1.48 = 0.9865, so *θ*<sub>c</sub> = arcsin 0.9865
 <div style="margin-top:10px; font-size:1.2em;">➜ The most common sensors of this kind are <b>optical fibres</b>.</div>
 </div>
 
-<div style="text-align:center; margin:1em 0;"><img src="../Images/fibre.bundle.jpg" alt="A bundle of glowing optical fibres" style="max-width:420px; width:100%; border-radius:12px;"></div>
+<div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:16px; margin:1.2em 0;">
+<div style="text-align:center;">
+<img src="../Images2/fib.gif" alt="Animation of light travelling through optical fibres" style="height:280px; max-width:100%; object-fit:cover; border-radius:12px; box-shadow:0 3px 10px rgba(0,0,0,0.25);">
+<div style="font-size:0.85em; margin-top:6px; color:#475569;"><a href="https://www.pexels.com/video/a-photo-of-a-fiber-optic-cable-with-lights-20523328/" target="_blank"><i>Optical fibres</i></a></div>
+</div>
+<div style="text-align:center;">
+<img src="../Images2/fib2.png" alt="A bundle of glowing optical fibres" style="height:280px; max-width:100%; object-fit:cover; border-radius:12px; box-shadow:0 3px 10px rgba(0,0,0,0.25);">
+<div style="font-size:0.85em; margin-top:6px; color:#475569;"><i>A bundle of optical fibres</i></div>
+</div>
+</div>
 
 <div style="background:linear-gradient(90deg,#0891b2,#06b6d4); color:#fff; border-radius:12px; padding:10px 18px; margin:2em 0 1em 0; font-size:1.3em; font-weight:bold;">1 · Why use light guides as sensors?</div>
 
@@ -277,7 +286,7 @@ sin *θ*<sub>c</sub> = 1.46 / 1.48 = 0.9865, so *θ*<sub>c</sub> = arcsin 0.9865
 </div>
 </div>
 
-<div style="text-align:center; margin:1em 0;"><img src="../Images/light.guides.png" alt="Light guides in cylindrical shape (core, cladding, coating) and planar shape (waveguide with coupling prisms on a base)" style="max-width:720px; width:100%;"><div style="font-size:0.9em; margin-top:6px; color:#475569;"><i>Light guides in cylindrical and planar shape</i> · Peter Gründler: Chemical Sensors, p. 199</div></div>
+<div style="text-align:center; margin:1em 0;"><img src="../Images2/fibcore.png" alt="Light guides in cylindrical shape (core, cladding, coating) and planar shape (waveguide with coupling prisms on a base)" style="max-width:720px; width:100%;"><div style="font-size:0.9em; margin-top:6px; color:#475569;"><i>Light guides in cylindrical and planar shape</i> · Peter Gründler: Chemical Sensors, p. 199</div></div>
 
 <details>
 <summary><span style="color:#0f766e;"><b>Analyte</b></span></summary>
@@ -357,7 +366,7 @@ This gives two types of optical fibres:
 </div>
 </div>
 
-<div style="text-align:center; margin:1em 0;"><img src="../Images/fibre.modes.png" alt="Top: single-mode optical fibre with 8 µm core, bottom: multimode fibre with 65 µm core, both 125 µm cladding" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px; color:#475569;"><i>Top: single-mode fibre, bottom: multimode fibre (cladding diameter 125 µm in both)</i> · Peter Gründler: Chemical Sensors, p. 201</div></div>
+<div style="text-align:center; margin:1em 0;"><img src="../Images2/fibtyp.png" alt="Top: single-mode optical fibre with 8 µm core, bottom: multimode fibre with 65 µm core, both 125 µm cladding" style="max-width:520px; width:100%;"><div style="font-size:0.9em; margin-top:6px; color:#475569;"><i>single-mode fibre,multimode fibre (cladding diameter 125 µm in both)</i> ·<a href="https://www.wolontek.com/single-mode-multi-mode-compatibility/" target="_blank">Wolontek</a></div></div>
 
 We look at both types in detail on the **next page**.
 
