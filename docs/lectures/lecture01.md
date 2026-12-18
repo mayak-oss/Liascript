@@ -1,8 +1,9 @@
 ## <span style="color: blue">Measurements and Fundamentals</span>
 
 <a href="../index.html?contents.md" target="_self">← All lectures</a>
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 
@@ -22,8 +23,8 @@
 ---
 ## <strong style="color: blue">Sensor
 </strong>
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 - Converts physical or chemical/biological values, or their changes, into electrical values and their changes (over time).
@@ -104,8 +105,8 @@ A sensor is a device that <span style="color: #7cb342"><b>receives a stimulus</b
 
 ## <strong style="color: blue">Transducer
 </strong>
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 
@@ -139,8 +140,8 @@ A sensor is a device that <span style="color: #7cb342"><b>receives a stimulus</b
 ---
 
 ## <span style="color: blue">Actuator</span>
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 
@@ -162,8 +163,8 @@ A sensor is a device that <span style="color: #7cb342"><b>receives a stimulus</b
 ---
 
 ## <span style="color: blue">SI Basic Units</span>
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <details>
@@ -233,8 +234,8 @@ Supplemental unit.
 
 ## <span style="color: blue">Example: Temperature as a Measurement</span>
 
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 Temperature shows nicely how a **unit of measurement** works: the same physical temperature can be written in different scales, as long as everyone agrees on a reference point.
@@ -266,8 +267,8 @@ What is 0 °C in Kelvin?
 ---
 
 ## <span style= "color: blue">Sensor Performance Parameters</span>
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <details>
@@ -387,8 +388,8 @@ For example, an alcohol sensor may also respond to **acetone**.
 
 ## <span style="color: blue">Classifying Sensors</span>
 
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 
@@ -586,8 +587,8 @@ For example, a thermocouple needs no extra power (passive), but its signal alway
 
 ## <span style="color: blue">Sensor System</span>
 
-<div style="position: absolute; top: 10px; right: 10px; z-index: 1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 A sensor is usually only the <b>first part of a complete measurement system</b>.  
@@ -709,8 +710,8 @@ And when an actuator is included, the system can also <b>respond to what it meas
 
 ## <span style="color:blue;">Chemical & Biological Sensors</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 <span style="color:#555; font-size:1.1em;">Terms and Definitions</span>
@@ -781,8 +782,8 @@ Not all sensors respond directly to a physical quantity.
 
 ## <span style="color: blue">Biosensors: Invasive or Non-invasive?</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-<img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 Biosensors can be sorted by **how they get their information**, and by **where the measurement takes place**.
@@ -932,8 +933,8 @@ From Latin: <b>"in place"</b>. The sample is not moved somewhere else for measur
 
 ## <span style="color:blue;">Biosensing in Practice</span>
 
-<div style="position:absolute; top:10px; right:10px; z-index:1000;">
-  <img src="../Images/Logo.uni.png" alt="Logo" style="width:80px;">
+<div style="position:absolute; top:2px; right:10px; z-index:1000;">
+<img src="../Images/Logo.uni.png" alt="Logo" style="display:block; margin-left:auto; width:clamp(60px,15vw,240px);">
 </div>
 
 A biosensor is more than just a sensing element. In practice, **recognition, transduction and signal processing work together** to turn information about an analyte into a signal that we can measure and interpret.
